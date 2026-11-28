@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Razor & Whiskey | Luxury Barbershop in San Marcos, TX</title>
+<meta name="description" content="Luxury cuts, hot towels and a pour on the house. Razor & Whiskey Luxury Barbershop, 118 W San Antonio St, San Marcos, TX. Unofficial barbers of Texas State.">
+<meta name="theme-color" content="#0b0a0a">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Razor & Whiskey">
+<meta property="og:title" content="Razor & Whiskey | Luxury Barbershop, San Marcos TX">
+<meta property="og:description" content="Luxury cuts. Hot towels. Good whiskey. Book your chair on San Antonio St.">
+<meta property="og:url" content="https://chadswilliamson.github.io/razor-whiskey/option-b/">
+<meta property="og:image" content="https://chadswilliamson.github.io/razor-whiskey/option-b/img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://chadswilliamson.github.io/razor-whiskey/option-b/img/og.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BarberShop", "name": "Razor & Whiskey Luxury Barbershop", "image": "https://chadswilliamson.github.io/razor-whiskey/option-b/img/og.jpg", "url": "https://chadswilliamson.github.io/razor-whiskey/option-b/", "telephone": "+1-737-392-2567", "priceRange": "$$", "address": {"@type": "PostalAddress", "streetAddress": "118 W San Antonio St", "addressLocality": "San Marcos", "addressRegion": "TX", "postalCode": "78666", "addressCountry": "US"}, "sameAs": ["https://www.instagram.com/razorandwhiskey/"], "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "17:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday", "Sunday"], "opens": "10:00", "closes": "16:00"}]}</script>
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: luxury barbershop with swagger, loud like its Instagram promos, the shop's own photos do the talking
+   IDEA a gallery wall in a sharp black-and-white shop: white walls, black frames, his logo on the door
+   PICTURE a full-width strip of real shop photos under the title: storefront, cuts, the pour
+   COLOUR white ground, black ink and bands, whiskey #c47a2c only on hover and highlights; TXST maroon only in the Bobcats band
+   TYPE Cormorant Garamond (logo serif) for elegance, Anton (his promo posters) for loud moments, Inter for text
+   LAYOUT laptop: centered title, 5-photo strip, black quick-book bar; phone: title, swipeable strip, sticky book button */
+:root{color-scheme:light;--bg:#fff;--ink:#0b0a0a;--mute:#5f5852;--line:#e6e1da;--soft:#f6f4f1;--whisk:#c47a2c;--maroon:#501214;--goldl:#c9ae7c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h2{font-size:clamp(34px,4.4vw,54px);margin-bottom:10px}
+h3{font-size:28px}
+a{color:inherit}
+img{max-width:100%;display:block}
+button,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--whisk);outline-offset:2px}
+.band{padding-block:clamp(40px,5.5vw,84px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mute);max-width:58ch;margin:0 0 28px;font-size:17px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:1.5px solid var(--ink);background:transparent;font-weight:600;text-decoration:none;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.btn:hover{border-color:var(--whisk);color:var(--whisk)}
+.btn.fill{background:var(--ink);color:#fff}
+.btn.fill:hover{background:var(--whisk);border-color:var(--whisk);color:#fff}
+.btn.white{border-color:#fff;color:#fff}
+.btn.white.fill{background:#fff;color:var(--ink)}
+.btn.white.fill:hover{background:var(--whisk);border-color:var(--whisk);color:#fff}
+/* nav */
+nav{position:sticky;top:0;z-index:30;background:#fffffff2;backdrop-filter:blur(8px);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:24px;padding:10px max(5vw,16px)}
+nav .logo{display:flex;align-items:center;gap:12px}
+nav .logo img{height:40px;width:auto}
+.npole{height:52px;width:13px;flex:none}
+.nstripes{animation:nspin 2.2s linear infinite}
+@keyframes nspin{to{transform:translateY(-80px)}}
+nav .links{display:flex;gap:24px;margin-left:auto;font-size:15px}
+nav .links a{text-decoration:none;color:var(--mute);white-space:nowrap}
+nav .btn{white-space:nowrap}
+@media(max-width:1020px){nav .links{display:none}nav .btn{margin-left:auto}}
+nav .links a:hover{color:var(--ink)}
+nav .btn{min-height:42px;padding:0 18px}
+/* hero */
+.hero{text-align:center;padding-bottom:0}
+.status{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:600;padding:7px 14px;border:1px solid var(--line);border-radius:999px}
+.dot{width:9px;height:9px;border-radius:50%;background:#2e9e4f;box-shadow:0 0 0 4px #2e9e4f26}
+.dot.closed{background:#c8432f;box-shadow:0 0 0 4px #c8432f26}
+.hero h1{font-size:clamp(42px,6vw,84px);margin:18px auto 14px;max-width:16ch}
+.hero p{color:var(--mute);font-size:18px;max-width:54ch;margin:0 auto 26px}
+.ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:clamp(32px,4vw,56px)}
+.strip figure{margin:0;overflow:hidden;aspect-ratio:4/5;background:var(--soft)}
+.strip img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.strip figure:hover img{transform:scale(1.05)}
+/* quick book */
+.qb{background:var(--ink);color:#fff;padding:22px max(5vw,16px)}
+.qb form{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:auto minmax(0,1.4fr) minmax(0,1fr) auto;gap:12px;align-items:end}
+.qb .t{font:600 26px 'Cormorant Garamond',serif;align-self:center;padding-right:10px}
+.qb label{display:grid;gap:6px;font-size:13px;color:#bdb5ac}
+.qb select{min-height:48px;background:#1a1817;border:1px solid #3a3634;color:#fff;padding:0 12px;font-size:16px}
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{border:1px solid var(--line);background:#fff;display:flex;flex-direction:column}
+.card figure{margin:0;aspect-ratio:4/3;overflow:hidden}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card:hover figure img{transform:scale(1.04)}
+.card .body{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+.card h3{margin-bottom:12px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:10px 0;border-top:1px solid var(--line)}
+.row b{font-weight:600}
+.row span{font-size:14px;color:var(--mute);grid-column:1}
+.row .p{grid-row:1;grid-column:2;font:600 22px 'Cormorant Garamond',serif;white-space:nowrap}
+.card .btn{margin-top:auto;align-self:flex-start}
+.card .sp{flex:1;min-height:14px}
+/* experience */
+.exp{background:var(--soft)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.pair{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:8px;align-items:end}
+.pair img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.pair img:last-child{aspect-ratio:4/5;margin-bottom:40px}
+.perks{display:grid;gap:0;margin:8px 0 26px}
+.perks div{display:grid;grid-template-columns:48px minmax(0,1fr);gap:14px;padding:16px 0;border-top:1px solid var(--line);align-items:start}
+.perks i{font:600 30px/1 'Cormorant Garamond',serif;color:var(--whisk);font-style:normal}
+.perks b{display:block}
+.perks span{color:var(--mute);font-size:15px}
+/* gallery */
+.ghead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tabs button{min-height:44px;padding:0 18px;border:1px solid var(--line);background:#fff;font-weight:600;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.gal button{padding:0;border:0;background:var(--soft);aspect-ratio:4/5;overflow:hidden;cursor:zoom-in;position:relative}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .5s,filter .5s}
+.gal button:hover img{transform:scale(1.05)}
+.gal button span{position:absolute;left:0;right:0;bottom:0;padding:28px 12px 10px;background:linear-gradient(#0000,#000a);color:#fff;font-size:14px;font-weight:600;text-align:left;opacity:0;transition:opacity .3s}
+.gal button:hover span,.gal button:focus-visible span{opacity:1}
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:60;background:#0b0a0af2;display:none;align-items:center;justify-content:center;padding:16px}
+.lb.on{display:flex}
+.lb figure{margin:0;max-width:min(560px,100%);text-align:center;color:#fff}
+.lb img{max-height:78svh;width:auto;margin:0 auto}
+.lb figcaption{margin-top:12px;font-size:15px;color:#d8d0c5}
+.lb .ctl{position:absolute;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;border:1px solid #ffffff55;background:#0006;color:#fff;font-size:26px;cursor:pointer}
+.lb .prev{left:max(2vw,8px)}.lb .next{right:max(2vw,8px)}
+.lb .x{position:absolute;top:14px;right:14px;width:48px;height:48px;border:0;background:none;color:#fff;font-size:30px;cursor:pointer}
+/* bobcats */
+.bob{background:var(--maroon);color:#fff}
+.bob .split{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+.bob .pair img:last-child{margin-bottom:0;margin-top:40px}
+.big{font:600 clamp(72px,10vw,128px)/.9 'Cormorant Garamond',serif;color:var(--goldl)}
+.bob p{color:#ead9d3;max-width:46ch}
+/* insta */
+.ig{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin-top:22px}
+.ig a{aspect-ratio:1;overflow:hidden;position:relative}
+.ig img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.ig a:hover img{transform:scale(1.07)}
+/* visit */
+.visit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,.9fr);gap:clamp(20px,3vw,40px);align-items:start}
+.visit img{width:100%;aspect-ratio:4/5;object-fit:cover}
+table{width:100%;border-collapse:collapse}
+td{padding:11px 0;border-bottom:1px solid var(--line)}
+td:last-child{text-align:right;white-space:nowrap}
+tr.today td{font-weight:700;color:var(--whisk)}
+footer{background:var(--ink);color:#bdb5ac;font-size:14px}
+footer .wrap{display:flex;gap:20px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+footer img{height:44px;width:auto}
+.note{font-size:13px;color:var(--mute);margin-top:14px}
+.mbook{display:none}
+.loud{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.01em;text-transform:uppercase;line-height:.95}
+/* snapshot strip */
+.strip{gap:clamp(8px,1.4vw,18px);padding:14px 4px 8px}
+.strip figure{position:relative;overflow:visible;aspect-ratio:auto;background:#fff;padding:8px 8px 34px;box-shadow:0 10px 24px #0b0a0a26;transition:transform .35s cubic-bezier(.3,1.4,.5,1)}
+.strip figure img{aspect-ratio:4/5;height:auto}
+.strip figure:nth-child(odd){transform:rotate(-2.4deg)}
+.strip figure:nth-child(even){transform:rotate(2deg) translateY(10px)}
+.strip figure:hover{transform:rotate(0) translateY(-10px) scale(1.04);z-index:2}
+.strip figure:hover img{transform:none}
+.strip figcaption{position:absolute;left:10px;bottom:7px;font:600 16px 'Cormorant Garamond',serif;color:var(--ink)}
+.sticker{position:absolute;z-index:3;font:400 15px/1 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.03em;padding:9px 12px;background:var(--whisk);color:#fff;transform:rotate(-8deg);box-shadow:0 4px 10px #0003}
+.sticker.k{background:var(--ink)}
+/* marquee */
+.marq{background:var(--ink);color:#fff;overflow:hidden;white-space:nowrap;border-block:3px solid var(--whisk)}
+.marq div{display:inline-flex;gap:28px;padding:14px 0;animation:mq 28s linear infinite}
+.marq span{font:400 clamp(22px,2.6vw,34px)/1 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.02em}
+.marq i{color:var(--whisk);font-style:normal}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* u need a haircut */
+.need{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.need img{width:100%;aspect-ratio:4/5;object-fit:cover;transform:rotate(-2deg);box-shadow:0 14px 30px #0b0a0a30;border:10px solid #fff}
+.need h2{font-size:clamp(64px,10vw,150px);margin:0 0 12px}
+.need h2 em{font-style:normal;color:var(--whisk)}
+.need p{font-size:19px;color:var(--mute);max-width:40ch}
+/* drink flip cards */
+.drinks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:6px 0 24px}
+.drink{perspective:700px;border:0;padding:0;background:none;cursor:pointer;aspect-ratio:3/4}
+.drink .in{display:block;position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d}
+.drink[aria-pressed=true] .in{transform:rotateY(180deg)}
+.drink .f,.drink .b{position:absolute;inset:0;backface-visibility:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:14px;text-align:left}
+.drink .f{background:var(--ink);color:#fff}
+.drink .f b{font:400 clamp(20px,2vw,26px)/1 Anton,Impact,sans-serif;text-transform:uppercase}
+.drink .f small{color:#bdb5ac;font-size:13px;margin-top:6px}
+.drink .b{background:var(--whisk);color:#fff;transform:rotateY(180deg);font:600 19px/1.2 'Cormorant Garamond',serif}
+.drink .glass{position:absolute;top:16px;left:14px;width:34px;height:44px}
+/* gallery shuffle */
+.gal button{transition:transform .4s}
+.shuffling .gal button{transform:scale(.92) rotate(var(--r,0deg))}
+/* pour card */
+.punchwrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.pcard{background:var(--ink);color:#fff;padding:26px;position:relative;box-shadow:0 14px 30px #0b0a0a30;transform:rotate(1.2deg)}
+.pcard img{height:38px;width:auto}
+.punch{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin:20px 0 14px}
+.hole{aspect-ratio:1;border-radius:50%;border:2px dashed #ffffff55;display:grid;place-items:center;font:400 15px Anton,Impact,sans-serif;color:#ffffff80}
+.hole.on{border:2px solid var(--whisk);background:var(--whisk);color:#fff;animation:pop .35s}
+.hole.last{border-color:var(--goldl);color:var(--goldl)}
+@keyframes pop{50%{transform:scale(1.25) rotate(-10deg)}}
+/* game day */
+.toggle{display:flex;align-items:center;gap:14px;margin-top:22px;font-weight:600}
+.switch{width:64px;height:36px;border-radius:999px;border:2px solid var(--goldl);background:transparent;position:relative;cursor:pointer;flex:none}
+.switch::after{content:"";position:absolute;top:4px;left:4px;width:24px;height:24px;border-radius:50%;background:var(--goldl);transition:left .2s}
+.switch[aria-checked=true]{background:var(--goldl)}
+.switch[aria-checked=true]::after{left:30px;background:var(--maroon)}
+.gdban{display:none;background:var(--goldl);color:var(--ink);text-align:center;padding:10px 16px;font:400 18px Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.03em}
+.gameday .gdban{display:block}
+.gameday nav{background:var(--maroon);border-color:var(--maroon)}
+.gameday nav .links a{color:#ead9d3}.gameday nav .logo img{filter:invert(1)}
+.gameday .qb,.gameday .marq,.gameday .drink .f,.gameday .pcard,.gameday footer{background:var(--maroon)}
+.gameday .marq{border-color:var(--goldl)}.gameday .marq i{color:var(--goldl)}
+/* toast + confetti */
+.toast{position:fixed;left:50%;top:22px;transform:translate(-50%,-140%);z-index:80;background:var(--ink);color:#fff;padding:14px 22px;font:400 20px Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.03em;transition:transform .35s;box-shadow:0 10px 24px #0005}
+.toast.on{transform:translate(-50%,0)}
+.cf{position:fixed;z-index:79;width:10px;height:16px;pointer-events:none;animation:fall 1.2s ease-in forwards}
+@keyframes fall{to{transform:translate(var(--dx),110vh) rotate(var(--rot));opacity:.6}}
+/* promo bar */
+.promo{background:var(--whisk);color:#fff;display:flex;align-items:center;justify-content:center;gap:14px;padding:9px 48px 9px 16px;position:relative;font:400 16px/1.2 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.03em;text-align:center}
+.promo a{color:#fff}
+.promo button{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:36px;height:36px;border:0;background:none;color:#fff;font-size:22px;cursor:pointer}
+.promo.off{display:none}
+/* always-on labels */
+.gal button span{opacity:1;font:400 14px/1.1 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.04em}
+.gal button em{position:absolute;top:10px;left:10px;font:600 12px Inter,sans-serif;font-style:normal;background:#fff;color:var(--ink);padding:4px 8px}
+/* barbers */
+.crew{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.barber{border:1px solid var(--line);background:#fff;display:flex;flex-direction:column}
+.barber .mono{aspect-ratio:5/3;overflow:hidden;background:var(--ink);color:#fff;display:grid;place-items:center;font:400 56px Anton,Impact,sans-serif;position:relative}
+.barber .mono small{position:absolute;left:12px;top:10px;font:600 12px Inter,sans-serif;color:var(--goldl);letter-spacing:.02em}
+.barber .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.barber h3{font-size:26px}
+.barber .av{width:58%;max-width:150px;aspect-ratio:1;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 3px var(--whisk)}
+.barber .avi{width:58%;max-width:150px;aspect-ratio:1;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 3px var(--whisk);display:grid;place-items:center}
+.barber .bd{margin:0;font-size:15px;color:var(--ink)}
+.barber .mono{aspect-ratio:auto;padding:22px 0}
+.barber .h{color:var(--mute);font-size:14px;margin:-6px 0 0}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:12px;font-weight:600;padding:4px 9px;border:1px solid var(--line);background:var(--soft)}
+.barber .links{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:8px}
+.barber .links a{font-size:14px;font-weight:600;min-height:40px;display:inline-flex;align-items:center;padding:0 12px;border:1px solid var(--ink);text-decoration:none}
+.barber .links a.fill{background:var(--ink);color:#fff}
+.barber .links a:hover{border-color:var(--whisk);color:var(--whisk)}.barber .links a.fill:hover{background:var(--whisk);color:#fff}
+.barber.star{border:2px solid var(--whisk)}
+/* spotlight */
+.spot{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:30px}
+.spot figure{margin:0;position:relative;background:#00000030}
+.spot img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.spot figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 14px;background:linear-gradient(#0000,#000c)}
+.spot figcaption b{display:block;font:400 26px/1 Anton,Impact,sans-serif;text-transform:uppercase;color:#fff}
+.spot figcaption span{font-size:14px;color:var(--goldl)}
+/* reviews + referral */
+.rr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.rbox{padding:clamp(22px,3vw,36px);border:1px solid var(--line)}
+.rbox.dark{background:var(--ink);color:#fff;border-color:var(--ink)}
+.stars{font-size:30px;letter-spacing:4px;color:var(--whisk)}
+.rbox h3{font-size:clamp(30px,3.4vw,42px);margin:8px 0 10px}
+.rbox p{color:var(--mute);margin:0 0 18px}.rbox.dark p{color:#bdb5ac}
+.rbox input{width:100%;min-height:48px;font-size:16px;padding:0 14px;border:1px solid #3a3634;background:#1a1817;color:#fff;margin:6px 0 10px}
+.msg{background:#1a1817;border:1px dashed #ffffff40;padding:14px;font-size:15px;color:#efe9df;margin:0 0 12px;min-height:72px}
+.gameday .promo{background:var(--goldl);color:var(--ink)}.gameday .promo a,.gameday .promo button{color:var(--ink)}
+@media(max-width:700px){.spot,.rr{grid-template-columns:minmax(0,1fr)}.promo{font-size:14px}}
+.reel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.reelframe{justify-self:center;width:min(400px,100%);background:#fff;border:1px solid var(--line);box-shadow:0 14px 30px #0b0a0a26;transform:rotate(1.5deg)}
+.reelframe iframe{display:block;width:100%;height:min(720px,82svh);border:0}
+@media(max-width:700px){.reel{grid-template-columns:minmax(0,1fr)}.reelframe{transform:none}}
+.top2{text-align:left}
+.herogrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.top2 h1{margin:18px 0 14px;max-width:12ch;font-size:clamp(44px,5.6vw,80px)}
+.top2 .hero p,.top2 p{margin:0 0 26px}
+.top2 .ctas{justify-content:flex-start}
+.top2 .reelframe iframe{height:min(640px,78svh)}
+@media(max-width:860px){.herogrid{grid-template-columns:minmax(0,1fr)}.top2 .reelframe{transform:none}}
+/* reveal on scroll */
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+.js .need img.rv,.js .pcard.rv{transform:translateY(28px) rotate(-4deg)}
+.js .need img.rv.in{transform:rotate(-2deg)}.js .pcard.rv.in{transform:rotate(1.2deg)}
+/* hero deal-in */
+.js .strip figure{animation:deal .9s cubic-bezier(.2,.9,.3,1.15) backwards}
+.strip figure:nth-child(1){animation-delay:.05s}.strip figure:nth-child(2){animation-delay:.15s}.strip figure:nth-child(3){animation-delay:.25s}.strip figure:nth-child(4){animation-delay:.35s}.strip figure:nth-child(5){animation-delay:.45s}
+@keyframes deal{from{opacity:0;translate:0 90px;scale:.9}}
+.js .hero h1,.js .hero p,.js .hero .ctas,.js .hero .status{animation:rise .8s cubic-bezier(.2,.8,.2,1) backwards}
+.js .hero p{animation-delay:.1s}.js .hero .ctas{animation-delay:.2s}
+@keyframes rise{from{opacity:0;translate:0 18px}}
+/* hero video slot */
+.hv{display:none;margin-top:clamp(28px,4vw,48px);position:relative}
+.hv.on{display:block}
+.hv video{width:100%;aspect-ratio:21/9;object-fit:cover;display:block;background:#000}
+@media(max-width:700px){.hv video{aspect-ratio:4/5}}
+@media(max-width:960px){.drinks{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.need,.punchwrap{grid-template-columns:minmax(0,1fr)}.strip figure:nth-child(even){transform:rotate(2deg)}.strip{padding-block:14px 20px}}
+@media(prefers-reduced-motion:reduce){.marq div,.cf,.hole.on,.nstripes,.js .strip figure,.js .hero h1,.js .hero p,.js .hero .ctas,.js .hero .status{animation:none}.js .rv,.js .rv.in{opacity:1;transform:none!important;transition:none}}
+@media(max-width:960px){.svc{grid-template-columns:minmax(0,1fr)}.card{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr)}.card figure{aspect-ratio:auto;height:100%}.visit{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.visit img{display:none}.gal{grid-template-columns:repeat(3,minmax(0,1fr))}.qb form{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.qb .t{grid-column:1/-1}}
+@media(max-width:700px){nav .links{display:none}nav .btn{margin-left:auto}.strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*max(5vw,16px));padding-inline:16px}.strip figure{flex:0 0 68%;scroll-snap-align:center}.split,.bob .split,.visit{grid-template-columns:minmax(0,1fr)}.card{display:flex}.card figure{aspect-ratio:4/3}.gal{grid-template-columns:repeat(2,minmax(0,1fr))}.ig{grid-template-columns:repeat(3,minmax(0,1fr))}.qb form{grid-template-columns:minmax(0,1fr)}.mbook{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:40;box-shadow:0 6px 20px #0004}body{padding-bottom:76px}.lb .ctl{top:auto;bottom:18px;transform:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="promo" id="promo"><span>Monday special: full service $50 <s style="opacity:.7">$65</s></span><a href="#book">Book it</a><button id="promox" aria-label="Hide announcement">×</button></div>
+<div class="gdban" id="gdban">Game day at R&amp;W · Eat 'em up, Cats · Wear maroon to your cut</div>
+<nav>
+  <a class="logo" href="#top"><svg class="npole" viewBox="0 0 60 260" aria-hidden="true">
+      <defs><clipPath id="ntube"><rect x="14" y="34" width="32" height="192" rx="16"/></clipPath>
+      <linearGradient id="nchrome" x1="0" x2="1"><stop offset="0" stop-color="#8f8a84"/><stop offset=".45" stop-color="#f4f1ec"/><stop offset="1" stop-color="#6f6a64"/></linearGradient></defs>
+      <circle cx="30" cy="14" r="12" fill="url(#nchrome)" stroke="#0b0a0a33"/>
+      <rect x="8" y="22" width="44" height="13" rx="4" fill="url(#nchrome)" stroke="#0b0a0a33"/>
+      <g clip-path="url(#ntube)"><rect x="14" y="34" width="32" height="192" fill="#fff"/><g class="nstripes" id="nstripes"></g><rect x="21" y="40" width="4" height="180" rx="2" fill="#fff" opacity=".5"/></g>
+      <rect x="14" y="34" width="32" height="192" rx="16" fill="none" stroke="#0b0a0a55" stroke-width="2"/>
+      <rect x="8" y="225" width="44" height="13" rx="4" fill="url(#nchrome)" stroke="#0b0a0a33"/>
+      <circle cx="30" cy="248" r="9" fill="url(#nchrome)" stroke="#0b0a0a33"/>
+    </svg><img src="img/logo-k.png" width="837" height="235" alt="Razor &amp; Whiskey Luxury Barbershop"></a>
+  <div class="links"><a href="#services">Services</a><a href="#crew">Barbers</a><a href="#gallery">Gallery</a><a href="#bobcats">Bobcats</a><a href="#visit">Visit</a></div>
+  <a class="btn fill" href="https://square.site/book/CS80DZ8GZ41S8/razor-whiskey-luxury-barbershop-san-marcos-tx">Book now</a>
+</nav>
+
+<header class="band hero top2" id="top"><div class="wrap">
+  <div class="herogrid">
+    <div class="hcopy">
+      <span class="status"><i class="dot" id="dot"></i><span id="stat">Checking hours…</span></span>
+      <h1>Luxury cuts. Hot towels. Good whiskey.</h1>
+      <p>Downtown San Marcos since 2020. Sharp fades, straight-razor shaves, good company and a pour on the house. Every. Single. Visit.</p>
+      <div class="ctas"><a class="btn fill" href="#book">Book your chair</a><a class="btn" href="#gallery">See the work</a></div>
+    </div>
+    <div class="reelframe"><iframe src="https://www.instagram.com/p/DHrDc_5JC1T/embed/" title="Razor and Whiskey Instagram reel" allowtransparency="true" allow="encrypted-media; autoplay; clipboard-write" scrolling="no"></iframe></div>
+  </div>
+  <div class="hv" id="hv"><video id="hvv" muted loop playsinline preload="none" aria-label="Razor and Whiskey in action"></video></div>
+  <div class="strip">
+    <figure><span class="sticker k" style="top:-10px;left:-8px">Est. 2020</span><img decoding="async" fetchpriority="high" width="551" height="659" src="img/storefront-sign.jpg" alt="Razor and Whiskey storefront on San Antonio Street"><figcaption>118 W San Antonio</figcaption></figure>
+    <figure><img decoding="async" width="551" height="659" src="img/slickback.jpg" alt="Slicked-back cut, side profile"><figcaption>Clean.</figcaption></figure>
+    <figure><span class="sticker" style="top:-12px;right:-6px;transform:rotate(7deg)">Pour's on us</span><img decoding="async" width="551" height="659" src="img/barber-pour.jpg" alt="Barber giving a hot towel service, whiskey on the tray"><figcaption>Hot towel + a pour</figcaption></figure>
+    <figure><img decoding="async" width="551" height="659" src="img/beard.jpg" alt="Full beard client in the chair"><figcaption>Beard game strong</figcaption></figure>
+    <figure><span class="sticker k" style="bottom:42px;right:-10px;transform:rotate(6deg)">21+ bar</span><img decoding="async" width="551" height="659" src="img/bar.jpg" alt="The whiskey bar inside the shop"><figcaption>The bar</figcaption></figure>
+  </div>
+</div></header>
+
+<div class="marq" aria-hidden="true"><div id="mq"></div></div>
+
+<section class="qb" id="book" aria-label="Quick book">
+  <form id="qbf">
+    <span class="t">Book in two taps</span>
+    <label for="qsvc">Service<select id="qsvc"></select></label>
+    <label for="qpour">Your pour<select id="qpour"><option>Whiskey, neat</option><option>Whiskey, on the rocks</option><option>Cold beer</option><option>Coffee or water</option></select></label>
+    <button class="btn white fill" type="submit">Find a time</button>
+  </form>
+</section>
+
+<section class="band" id="services"><div class="wrap">
+  <h2>Services</h2>
+  <p class="lead">Every service is about an hour in the chair, finished with a hot towel and your choice of pour.</p>
+  <div class="svc" id="svc"></div>
+  <p class="note">Prices from the current booking page.</p>
+</div></section>
+
+<section class="band" id="crew"><div class="wrap">
+  <h2>Meet the barbers</h2>
+  <p class="lead">Every chair has its own style. Pick your barber, see their work, book straight with them.</p>
+  <div class="crew" id="crewg"></div>
+  <p class="note">Barbers and bios from the shop's Square booking page.</p>
+</div></section>
+
+<section class="band" id="need" style="background:var(--soft)"><div class="wrap need">
+  <img decoding="async" width="551" height="659" src="img/haircut-floor.jpg" alt="The words U NEED A HAIRCUT spelled out in cut hair on the shop floor">
+  <div>
+    <h2 class="loud">U need a <em>haircut.</em></h2>
+    <p>Your barber noticed. Your mom noticed. Your group chat definitely noticed. Let's fix that before the weekend.</p>
+    <div class="ctas" style="justify-content:flex-start;margin-top:22px"><a class="btn fill" href="#book">Fine, book me in</a><a class="btn" href="#gallery">Show me proof</a></div>
+  </div>
+</div></section>
+
+<section class="band exp" id="experience"><div class="wrap split">
+  <div class="pair"><img decoding="async" width="551" height="659" src="img/client-glass.jpg" alt="Client relaxing in the chair with a glass of whiskey"><img decoding="async" width="551" height="659" src="img/beer.jpg" alt="A cold beer at the shop bar"></div>
+  <div>
+    <h2>Every cut comes with a pour</h2>
+    <p class="lead">Pull up a chair, pick your drink and settle in. This is the part of the week you look forward to.</p>
+    <p class="it" style="margin:0 0 10px;font-weight:600">Tap a glass to see what you're in for:</p>
+    <div class="drinks" id="drinks"></div>
+    <p class="note" style="margin:0 0 20px">Whiskey and beer for 21+ with ID. Pours are complimentary with any service.</p>
+        <a class="btn fill" href="#book">Book with a pour</a>
+  </div>
+</div></section>
+
+<section class="band" id="gallery"><div class="wrap">
+  <div class="ghead"><div><h2>The work</h2><p class="lead" style="margin:0">Tap any photo to see it full size.</p></div><div style="display:flex;gap:8px;flex-wrap:wrap"><div class="tabs" id="tabs"></div><button class="btn" id="shuf" style="min-height:44px">Shuffle the wall</button></div></div>
+  <div class="gal" id="gal"></div>
+</div></section>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="x" id="lbx" aria-label="Close">×</button>
+  <button class="ctl prev" id="lbp" aria-label="Previous photo">‹</button>
+  <figure><img id="lbi" src="" alt=""><figcaption id="lbc"></figcaption></figure>
+  <button class="ctl next" id="lbn" aria-label="Next photo">›</button>
+</div>
+
+<section class="band bob" id="bobcats"><div class="wrap"><div class="split" style="align-items:end">
+  <div>
+    <h2>Unofficial barbers of Texas State</h2>
+    <p>From students in the chair to athletes on the field, Razor &amp; Whiskey backs the Bobcats, and Texas State students get their own cut on the menu.</p>
+    <div class="big">15+</div>
+    <p style="font-size:19px;margin-top:6px"><b>NIL deals</b> with Texas State athletes, and counting</p>
+    <button class="btn white fill" id="studBtn" style="margin-top:14px">Book the Texas State cut</button>
+    <div class="toggle"><button class="switch" role="switch" aria-checked="false" id="gd" aria-label="Game-day mode"></button><span>Game-day mode: turn the whole site maroon and gold</span></div>
+  </div>
+  <div><h3 style="font-size:clamp(30px,3.4vw,44px)">Bobcats in the chair</h3><p>Athletes, coaches and game-day regulars. Spotlights on the Bobcats who sit in our chairs are coming soon.</p></div>
+  </div>
+  <div class="spot" id="spot"></div>
+</div></section>
+
+<section class="band" id="ig"><div class="wrap">
+  <div class="ghead" style="margin:0"><div><h2>@razorandwhiskey</h2><p class="lead" style="margin:0">New cuts, specials and shop life, straight from Instagram.</p></div><a class="btn" href="https://www.instagram.com/razorandwhiskey/">Follow on Instagram</a></div>
+  <div class="ig" id="igrid"></div>
+  <p class="note">On the live site this row updates on its own with the latest posts.</p>
+</div></section>
+
+<section class="band" id="card"><div class="wrap punchwrap">
+  <div>
+    <h2>The pour card</h2>
+    <p class="lead">Every cut gets a stamp. Fill the card and your sixth visit comes with a top-shelf pour. Go ahead, tap it.</p>
+    <div class="ctas" style="justify-content:flex-start"><button class="btn fill" id="stamp">Stamp a visit</button><button class="btn" id="unstamp">Start over</button></div>
+    <p class="note" id="pmsg"></p>
+  </div>
+  <div class="pcard"><img src="img/logo-w.png" width="837" height="235" alt="Razor &amp; Whiskey"><div class="punch" id="punch"></div><p style="margin:0;color:#bdb5ac;font-size:14px">Demo card. The real one stamps itself from Square checkouts.</p></div>
+</div></section>
+
+<section class="band" id="love"><div class="wrap rr">
+  <div class="rbox">
+    <div class="stars" aria-hidden="true">★★★★★</div>
+    <h3>Looking sharp? Tell Google.</h3>
+    <p>A quick review helps the next person in San Marcos find a great barber, and it means the world to a local shop.</p>
+    <div class="ctas" style="justify-content:flex-start"><a class="btn fill" href="https://www.google.com/search?q=Razor+%26+Whiskey+Luxury+Barbershop+San+Marcos+TX">Leave a Google review</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Razor+%26+Whiskey+118+W+San+Antonio+St+San+Marcos+TX">See us on Google Maps</a></div>
+  </div>
+  <div class="rbox dark">
+    <h3>Send a friend. Get a pour upgrade.</h3>
+    <p>Type your name and we'll write the text for you. When your friend books and mentions you, your next pour is top shelf.</p>
+    <label for="refn" style="font-size:14px;color:#bdb5ac">Your first name</label>
+    <input id="refn" autocomplete="given-name" placeholder="Marcus" maxlength="24">
+    <div class="msg" id="refmsg"></div>
+    <div class="ctas" style="justify-content:flex-start"><button class="btn white fill" id="refcopy">Copy the text</button></div>
+    <p class="note" style="color:#8f877f;margin-top:12px">Sample reward. The shop sets the real referral offer.</p>
+  </div>
+</div></section>
+
+<section class="band" id="visit" style="background:var(--soft)"><div class="wrap visit">
+  <img decoding="async" width="551" height="659" src="img/storefront.jpg" alt="Front door of Razor and Whiskey">
+  <div>
+    <h2>Visit the shop</h2>
+    <p style="font-size:18px;margin:0 0 6px"><b>118 W San Antonio St</b><br>San Marcos, TX 78666</p>
+    <p style="margin:0 0 22px">Call or text <b>737-392-2567</b></p>
+    <div class="ctas" style="justify-content:flex-start"><a class="btn fill" href="https://maps.google.com/?q=118+W+San+Antonio+St+San+Marcos+TX+78666">Directions</a><a class="btn" href="https://square.site/book/CS80DZ8GZ41S8/razor-whiskey-luxury-barbershop-san-marcos-tx">Book now</a></div>
+  </div>
+  <div><h3 style="margin-bottom:8px">Hours</h3><table id="hrs"></table></div>
+</div></section>
+
+<footer class="band" style="padding-block:30px"><div class="wrap"><img src="img/logo-w.png" width="837" height="235" alt="Razor &amp; Whiskey"><span>© 2026 Razor &amp; Whiskey · San Marcos, TX</span></div></footer>
+
+<a class="btn fill mbook" href="#book">Book your chair</a>
+<div class="toast" id="toast" role="status">See you in the chair</div>
+
+<script>
+{
+const SQ='https://square.site/book/CS80DZ8GZ41S8/razor-whiskey-luxury-barbershop-san-marcos-tx';
+const $=id=>document.getElementById(id);
+const groups=[
+ {t:'Haircuts',img:'fade-1.jpg',alt:'Fresh low fade',items:[["Men's haircut",'No beard service',50],['Texas State student','Bring your Bobcat ID',55],['Kids haircut','Up to 12 years old, 45 min',40],['Senior cut','65 and up',40]]},
+ {t:'Full service & beards',img:'beard.jpg',alt:'Full beard in the chair',items:[["Men's full service",'Cut, beard or shave, hot towel, brows',65],['Beard service','Hot towel beard work, 55 min',40]]},
+ {t:'Shaves',img:'barber-pour.jpg',alt:'Hot towel service',items:[['Head shave, full','Straight razor head plus face or beard',65],['Head shave','Straight razor and hot towels',50]]}];
+const photos=[
+ ['fade-1','Clean low fade','cuts','Low fade'],['slickback','Slick back, side profile','cuts','Slick back'],['pomp','Pompadour with a taper','cuts','Taper'],['crop-cut','Textured crop','cuts','Textured crop'],['beard','Full beard, shaped','cuts','Beard detail'],['haircut-floor','Sign on the floor says it all','shop'],
+ ['barber-pour','Hot towel with a pour on the tray','shop'],['client-glass','Whiskey in the chair','shop'],['bar','The bar','shop'],['barber-chair','Ready for the next client','shop'],['interior-door','Doors open','shop'],['barber-hat','Out front on San Antonio St','shop'],
+ ['stadium','On the field with the Bobcats','bobcats'],['flag','Flying the R&W flag','bobcats'],['storefront','118 W San Antonio St','shop'],['storefront-sign','Razor & Whiskey, Luxury Barbershop','shop']];
+const hours=[['Sunday',10,16],['Monday',null],['Tuesday',9,17],['Wednesday',9,17],['Thursday',9,17],['Friday',9,17],['Saturday',10,16]];
+const fmt=h=>(h%12||12)+(h>=12?'pm':'am');
+
+function status(){const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());const g=t=>p.find(x=>x.type===t).value;const d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday'));const h=+g('hour')%24+ +g('minute')/60;const r=hours[d];const open=r[1]!=null&&h>=r[1]&&h<r[2];let m;
+ if(open)m='Open now until '+fmt(r[2]);else if(r[1]!=null&&h<r[1])m='Opens today at '+fmt(r[1]);else{let i=d,k=0;do{i=(i+1)%7;k++}while(hours[i][1]==null);m='Closed · opens '+(k===1?'tomorrow':hours[i][0])+' at '+fmt(hours[i][1])}
+ $('dot').className='dot'+(open?'':' closed');$('stat').textContent=m;
+ $('hrs').innerHTML=hours.map((x,i)=>`<tr class="${i===d?'today':''}"><td>${x[0]}${i===d?' (today)':''}</td><td>${x[1]==null?'Closed':fmt(x[1])+' – '+fmt(x[2])}</td></tr>`).join('')}
+status();setInterval(status,60000);
+
+// services + quick book
+$('svc').innerHTML=groups.map(g=>`<article class="card"><figure><img decoding="async" width="551" height="659" src="img/${g.img}" alt="${g.alt}" loading="lazy"></figure><div class="body"><h3>${g.t}</h3>${g.items.map(i=>`<div class="row"><b>${i[0]}</b><span class="p">$${i[2]}</span><span>${i[1]}</span></div>`).join('')}<div class="sp"></div><a class="btn fill" href="#book" data-svc="${g.items[0][0]}">Book ${g.t.split(' ')[0].toLowerCase()}</a></div></article>`).join('');
+const all=groups.flatMap(g=>g.items);
+$('qsvc').innerHTML=all.map(i=>`<option value="${i[0]}">${i[0]} · $${i[2]}</option>`).join('');
+document.addEventListener('click',e=>{const a=e.target.closest('[data-svc]');if(a)$('qsvc').value=a.dataset.svc});
+$('studBtn').onclick=()=>{$('qsvc').value='Texas State student';$('book').scrollIntoView()};
+const red=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function party(x,y){if(red)return;const cols=['#c47a2c','#0b0a0a','#c9ae7c','#ffffff'];for(let i=0;i<36;i++){const c=document.createElement('i');c.className='cf';c.style.left=x+'px';c.style.top=y+'px';c.style.background=cols[i%4];c.style.border='1px solid #0002';c.style.setProperty('--dx',(Math.random()*400-200)+'px');c.style.setProperty('--rot',(Math.random()*720-360)+'deg');c.style.animationDelay=(Math.random()*.15)+'s';document.body.appendChild(c);setTimeout(()=>c.remove(),1500)}}
+function toast(t){$('toast').textContent=t;$('toast').classList.add('on');setTimeout(()=>$('toast').classList.remove('on'),1800)}
+$('qbf').addEventListener('submit',e=>{e.preventDefault();const r=e.submitter?e.submitter.getBoundingClientRect():{left:innerWidth/2,top:innerHeight/2,width:0};party(r.left+r.width/2,r.top);toast('See you in the chair');setTimeout(()=>{location.href=SQ},red?0:1100)});
+
+// reveal on scroll
+const rio=('IntersectionObserver' in window)?new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rio.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'}):null;
+function reveal(root){(root||document).querySelectorAll('main h2,section h2,.lead,.card,.need img,.pair img,.gal button,.pcard,.drink,.ig a,.visit>*,.svc+.note,.big').forEach((el,i)=>{if(el.closest('.hero')||el.classList.contains('rv'))return;el.classList.add('rv');const sib=[...el.parentElement.children].indexOf(el);el.style.setProperty('--d',Math.min(sib,6)*0.08+'s');rio?rio.observe(el):el.classList.add('in')})}
+reveal();
+
+// hero depth: photos drift with the pointer
+const strip=document.querySelector('.strip');
+if(!red&&matchMedia('(hover:hover)').matches){strip.addEventListener('pointermove',e=>{const r=strip.getBoundingClientRect();const mx=(e.clientX-r.left)/r.width-.5,my=(e.clientY-r.top)/r.height-.5;[...strip.children].forEach((f,i)=>{const k=(i%2?1:-1)*(6+i*2);f.style.translate=`${mx*k}px ${my*k*.6}px`})});strip.addEventListener('pointerleave',()=>[...strip.children].forEach(f=>f.style.translate=''))}
+
+// hero video: drop a clip at media/hero.mp4 and it appears automatically
+const hv=$('hvv');hv.addEventListener('loadeddata',()=>{$('hv').classList.add('on');if(!red)hv.play().catch(()=>{})});hv.addEventListener('error',()=>{},true);
+hv.src='media/hero.mp4';hv.load();
+
+// barbers
+const SQB=SQ;
+const crew=[
+ {n:'Joshua "Q" Quintero',i:'Q',av:'av-q',h:'q.tha_barber',yrs:'10+ years',d:'Clean blends, textured scissor work and properly shaped beards.',t:['Clean fades','Sharp lineups','Shear work','Beards'],site:'https://bookwithqthabarber.com/',book:'https://squareup.com/appointments/book/2509ac9a-4d3b-4868-9444-7f561ed4a530/CS80DZ8GZ41S8/start?hl=en-US',star:1},
+ {n:'Chas Garza',i:'CG',av:'av-chas',h:'thechasgarza',d:'High-level, skilled cuts. Any cut or style, executed perfectly.',t:['Precision cuts','Any style']},
+ {n:'Iliana Tamez',i:'IT',h:'ilianakrisoltamez_',d:'Precision and care in every service, from razor shaves to shear work.',t:['Straight razor shaves','Shear work']},
+ {n:'John Duran',i:'JD',av:'av-john',d:'One of the shop\u2019s experienced, recommended pros. Meticulous with cuts and styles.',t:['Haircuts','Styling']},
+ {n:'Erick Suarez',i:'ES',av:'av-erick',h:'ericksuarezcastro',d:'Razor work and beard sculpting, straight from his reels.',t:['Razor work','Beard sculpting']}];
+$('crewg').innerHTML=crew.map(b=>`<article class="barber${b.star?' star':''}"><div class="mono">${b.yrs?`<small>${b.yrs} behind the chair</small>`:''}${b.av?`<img class="av" src="img/${b.av}.png" alt="${b.n}" width="240" height="240" loading="lazy">`:`<span class="avi">${b.i}</span>`}</div><div class="body"><h3>${b.n}</h3>${b.h?`<p class="h">@${b.h}</p>`:''}<p class="bd">${b.d}</p><div class="tags">${b.t.map(t=>`<span>${t}</span>`).join('')}</div><div class="links"><a class="fill" href="${b.book||SQB}">Book${b.star?' with Q':''}</a>${b.h?`<a href="https://www.instagram.com/${b.h}/">Instagram</a>`:''}${b.site?`<a href="${b.site}">Q's site</a>`:''}</div></div></article>`).join('');
+
+// bobcat spotlight
+$('spot').innerHTML=[['stadium','On the field','Game day with the Bobcats'],['flag','Flying the flag','R&W in the stands']].map(x=>`<figure><img src="img/${x[0]}.jpg" alt="${x[2]}" loading="lazy" decoding="async"><figcaption><b>${x[1]}</b><span>${x[2]}</span></figcaption></figure>`).join('');
+
+// promo bar
+$('promox').onclick=()=>{$('promo').classList.add('off');try{sessionStorage.setItem('rw-promo','x')}catch(_){}};
+try{if(sessionStorage.getItem('rw-promo'))$('promo').classList.add('off')}catch(_){}
+
+// referral text
+function refText(){const n=($('refn').value||'').trim()||'Your friend';return `Yo, you need a haircut. Go see Razor & Whiskey on San Antonio St in San Marcos. Hot towel, free pour, fresh cut. Tell them ${n} sent you. Book here: ${SQ}`}
+const upd=()=>{$('refmsg').textContent=refText()};$('refn').addEventListener('input',upd);upd();
+$('refcopy').onclick=e=>{const b=e.currentTarget;const done=()=>{b.textContent='Copied! Now text it';setTimeout(()=>b.textContent='Copy the text',2200)};
+ if(navigator.clipboard)navigator.clipboard.writeText(refText()).then(done).catch(()=>{const r=document.createRange();r.selectNodeContents($('refmsg'));const sel=getSelection();sel.removeAllRanges();sel.addRange(r);b.textContent='Selected, press copy'});else done()};
+
+// nav barber pole
+$('nstripes').innerHTML=Array.from({length:12},(_,i)=>`<path d="M6 ${i*40-40}l48 -34v18l-48 34z" fill="${i%2?'#0b0a0a':'#c47a2c'}"/>`).join('');
+
+// marquee
+const words=['Fresh fades','Hot towels','Cold beer','Good whiskey','Straight razor','Eat \'em up, Cats','San Marcos, TX','Est. 2020'];
+const run=words.map(w=>`<span>${w}</span><i class="loud" style="font-size:28px">✦</i>`).join('');$('mq').innerHTML=run+run;
+
+// drink flip cards
+const drinks=[['Whiskey, neat','The classic','Sip slow. Your barber is an artist, not a pit crew.'],['On the rocks','One big cube','Cool, calm and lined up.'],['Cold beer','A Texas pick','Crack one, kick back, watch the game on the shop TVs.'],['Coffee','Zero proof','Lunch break cut? We got you, and your boss never has to know.']];
+$('drinks').innerHTML=drinks.map((d,i)=>`<button class="drink" aria-pressed="false" aria-label="${d[0]}: tap to flip"><span class="in"><span class="f"><svg class="glass" viewBox="0 0 34 44"><path d="M3 4h28l-3 36H6z" fill="none" stroke="#fff" stroke-width="2"/><path d="M5 ${i===2?10:24}h24l-1.6 ${i===2?28:14}H6.6z" fill="${i===3?'#6b4a33':'#c47a2c'}"/></svg><b>${d[0]}</b><small>${d[1]}</small></span><span class="b">${d[2]}</span></span></button>`).join('');
+$('drinks').addEventListener('click',e=>{const b=e.target.closest('.drink');if(b)b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true')});
+
+// pour card
+let stamps=3;try{const v=localStorage.getItem('rw-stamps');if(v!==null)stamps=+v}catch(_){}
+function punch(){$('punch').innerHTML=Array.from({length:6},(_,i)=>`<div class="hole ${i<stamps?'on':''} ${i===5?'last':''}">${i===5?'Pour':i+1}</div>`).join('');
+ $('pmsg').textContent=stamps>=6?'Card full. Top-shelf pour on your next visit!':stamps===5?'One more cut to the top-shelf pour.':(5-stamps)+' more cuts to go.';
+ try{localStorage.setItem('rw-stamps',stamps)}catch(_){}}
+$('stamp').onclick=e=>{stamps=stamps>=6?1:stamps+1;punch();if(stamps===6){const r=e.currentTarget.getBoundingClientRect();party(r.left+r.width/2,r.top);toast('Top shelf, earned')}};
+$('unstamp').onclick=()=>{stamps=0;punch()};punch();
+
+// game day
+$('gd').onclick=e=>{const on=e.currentTarget.getAttribute('aria-checked')!=='true';e.currentTarget.setAttribute('aria-checked',on);document.documentElement.classList.toggle('gameday',on);if(on){const r=e.currentTarget.getBoundingClientRect();party(r.left+20,r.top);toast("Eat 'em up, Cats")}};
+
+// gallery + lightbox
+const T=[['all','All'],['cuts','Cuts'],['shop','The shop'],['bobcats','Bobcats']];let tab='all',view=[],cur=0;
+function gal(){$('tabs').innerHTML=T.map(t=>`<button data-t="${t[0]}" aria-pressed="${tab===t[0]}">${t[1]}</button>`).join('');
+ view=photos.filter(p=>tab==='all'||p[2]===tab);
+ if(typeof reveal==='function')setTimeout(()=>reveal($('gal')),0);
+ $('gal').innerHTML=view.map((p,i)=>`<button data-i="${i}" aria-label="Open photo: ${p[1]}">${p[2]==='cuts'?'<em>'+(p[3]||'Fresh cut')+'</em>':''}<img decoding="async" width="551" height="659" src="img/${p[0]}.jpg" alt="${p[1]}" loading="lazy"><span>${p[1]}</span></button>`).join('')}
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){tab=b.dataset.t;gal()}});
+function show(i){cur=(i+view.length)%view.length;const p=view[cur];$('lbi').src='img/'+p[0]+'.jpg';$('lbi').alt=p[1];$('lbc').textContent=p[1]+'  ·  '+(cur+1)+' of '+view.length}
+$('gal').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;show(+b.dataset.i);$('lb').classList.add('on');$('lbx').focus()});
+const close=()=>$('lb').classList.remove('on');
+$('lbx').onclick=close;$('lbp').onclick=()=>show(cur-1);$('lbn').onclick=()=>show(cur+1);
+$('lb').addEventListener('click',e=>{if(e.target.id==='lb')close()});
+document.addEventListener('keydown',e=>{if(!$('lb').classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)});
+let sx=0;$('lb').addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
+$('lb').addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)show(cur+(dx<0?1:-1))});
+gal();
+$('shuf').onclick=()=>{const g=$('gal');document.body.classList.add('shuffling');[...g.children].forEach(b=>b.style.setProperty('--r',(Math.random()*10-5)+'deg'));
+ setTimeout(()=>{for(let i=photos.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[photos[i],photos[j]]=[photos[j],photos[i]]}gal();document.body.classList.remove('shuffling')},red?0:300)};
+
+// instagram row
+$('igrid').innerHTML=['pomp','barber-hat','client-glass','crop-cut','flag','interior-door'].map(n=>`<a href="https://www.instagram.com/razorandwhiskey/" aria-label="Open @razorandwhiskey on Instagram"><img decoding="async" width="551" height="659" src="img/${n}.jpg" alt="" loading="lazy"></a>`).join('');
+}
+</script>
+</body>
+</html>
