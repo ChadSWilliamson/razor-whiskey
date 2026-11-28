@@ -3,7 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Razor & Whiskey Photo Edition</title>
+<title>Razor & Whiskey | Luxury Barbershop in San Marcos, TX</title>
+<meta name="description" content="Luxury cuts, hot towels and a pour on the house. Razor & Whiskey Luxury Barbershop, 118 W San Antonio St, San Marcos, TX. Unofficial barbers of Texas State.">
+<meta name="theme-color" content="#0b0a0a">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Razor & Whiskey">
+<meta property="og:title" content="Razor & Whiskey | Luxury Barbershop, San Marcos TX">
+<meta property="og:description" content="Luxury cuts. Hot towels. Good whiskey. Book your chair on San Antonio St.">
+<meta property="og:url" content="https://chadswilliamson.github.io/razor-whiskey/option-b/">
+<meta property="og:image" content="https://chadswilliamson.github.io/razor-whiskey/option-b/img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://chadswilliamson.github.io/razor-whiskey/option-b/img/og.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BarberShop", "name": "Razor & Whiskey Luxury Barbershop", "image": "https://chadswilliamson.github.io/razor-whiskey/option-b/img/og.jpg", "url": "https://chadswilliamson.github.io/razor-whiskey/option-b/", "telephone": "+1-737-392-2567", "priceRange": "$$", "address": {"@type": "PostalAddress", "streetAddress": "118 W San Antonio St", "addressLocality": "San Marcos", "addressRegion": "TX", "postalCode": "78666", "addressCountry": "US"}, "sameAs": ["https://www.instagram.com/razorandwhiskey/"], "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "17:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday", "Sunday"], "opens": "10:00", "closes": "16:00"}]}</script>
+<script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -195,9 +210,26 @@ footer img{height:44px;width:auto}
 .toast.on{transform:translate(-50%,0)}
 .cf{position:fixed;z-index:79;width:10px;height:16px;pointer-events:none;animation:fall 1.2s ease-in forwards}
 @keyframes fall{to{transform:translate(var(--dx),110vh) rotate(var(--rot));opacity:.6}}
+/* reveal on scroll */
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+.js .need img.rv,.js .pcard.rv{transform:translateY(28px) rotate(-4deg)}
+.js .need img.rv.in{transform:rotate(-2deg)}.js .pcard.rv.in{transform:rotate(1.2deg)}
+/* hero deal-in */
+.js .strip figure{animation:deal .9s cubic-bezier(.2,.9,.3,1.15) backwards}
+.strip figure:nth-child(1){animation-delay:.05s}.strip figure:nth-child(2){animation-delay:.15s}.strip figure:nth-child(3){animation-delay:.25s}.strip figure:nth-child(4){animation-delay:.35s}.strip figure:nth-child(5){animation-delay:.45s}
+@keyframes deal{from{opacity:0;translate:0 90px;scale:.9}}
+.js .hero h1,.js .hero p,.js .hero .ctas,.js .hero .status{animation:rise .8s cubic-bezier(.2,.8,.2,1) backwards}
+.js .hero p{animation-delay:.1s}.js .hero .ctas{animation-delay:.2s}
+@keyframes rise{from{opacity:0;translate:0 18px}}
+/* hero video slot */
+.hv{display:none;margin-top:clamp(28px,4vw,48px);position:relative}
+.hv.on{display:block}
+.hv video{width:100%;aspect-ratio:21/9;object-fit:cover;display:block;background:#000}
+@media(max-width:700px){.hv video{aspect-ratio:4/5}}
 @media(max-width:960px){.drinks{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){.need,.punchwrap{grid-template-columns:minmax(0,1fr)}.strip figure:nth-child(even){transform:rotate(2deg)}.strip{padding-block:14px 20px}}
-@media(prefers-reduced-motion:reduce){.marq div,.cf,.hole.on,.nstripes{animation:none}}
+@media(prefers-reduced-motion:reduce){.marq div,.cf,.hole.on,.nstripes,.js .strip figure,.js .hero h1,.js .hero p,.js .hero .ctas,.js .hero .status{animation:none}.js .rv,.js .rv.in{opacity:1;transform:none!important;transition:none}}
 @media(max-width:960px){.svc{grid-template-columns:minmax(0,1fr)}.card{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr)}.card figure{aspect-ratio:auto;height:100%}.visit{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.visit img{display:none}.gal{grid-template-columns:repeat(3,minmax(0,1fr))}.qb form{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.qb .t{grid-column:1/-1}}
 @media(max-width:700px){nav .links{display:none}nav .btn{margin-left:auto}.strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*max(5vw,16px));padding-inline:16px}.strip figure{flex:0 0 68%;scroll-snap-align:center}.split,.bob .split,.visit{grid-template-columns:minmax(0,1fr)}.card{display:flex}.card figure{aspect-ratio:4/3}.gal{grid-template-columns:repeat(2,minmax(0,1fr))}.ig{grid-template-columns:repeat(3,minmax(0,1fr))}.qb form{grid-template-columns:minmax(0,1fr)}.mbook{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:40;box-shadow:0 6px 20px #0004}body{padding-bottom:76px}.lb .ctl{top:auto;bottom:18px;transform:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
@@ -215,7 +247,7 @@ footer img{height:44px;width:auto}
       <rect x="14" y="34" width="32" height="192" rx="16" fill="none" stroke="#0b0a0a55" stroke-width="2"/>
       <rect x="8" y="225" width="44" height="13" rx="4" fill="url(#nchrome)" stroke="#0b0a0a33"/>
       <circle cx="30" cy="248" r="9" fill="url(#nchrome)" stroke="#0b0a0a33"/>
-    </svg><img src="img/logo-k.png" alt="Razor &amp; Whiskey Luxury Barbershop"></a>
+    </svg><img src="img/logo-k.png" width="837" height="235" alt="Razor &amp; Whiskey Luxury Barbershop"></a>
   <div class="links"><a href="#services">Services</a><a href="#experience">The pour</a><a href="#card">Pour card</a><a href="#gallery">Gallery</a><a href="#bobcats">Bobcats</a><a href="#visit">Visit</a></div>
   <a class="btn fill" href="https://square.site/book/CS80DZ8GZ41S8/razor-whiskey-luxury-barbershop-san-marcos-tx">Book now</a>
 </nav>
@@ -225,12 +257,13 @@ footer img{height:44px;width:auto}
   <h1>Luxury cuts. Hot towels. Good whiskey.</h1>
   <p>Downtown San Marcos since 2020. Sharp fades, straight-razor shaves, good company and a pour on the house. Every. Single. Visit.</p>
   <div class="ctas"><a class="btn fill" href="#book">Book your chair</a><a class="btn" href="#gallery">See the work</a></div>
+  <div class="hv" id="hv"><video id="hvv" muted loop playsinline preload="none" aria-label="Razor and Whiskey in action"></video></div>
   <div class="strip">
-    <figure><span class="sticker k" style="top:-10px;left:-8px">Est. 2020</span><img src="img/storefront-sign.jpg" alt="Razor and Whiskey storefront on San Antonio Street"><figcaption>118 W San Antonio</figcaption></figure>
-    <figure><img src="img/slickback.jpg" alt="Slicked-back cut, side profile"><figcaption>Clean.</figcaption></figure>
-    <figure><span class="sticker" style="top:-12px;right:-6px;transform:rotate(7deg)">Pour's on us</span><img src="img/barber-pour.jpg" alt="Barber giving a hot towel service, whiskey on the tray"><figcaption>Hot towel + a pour</figcaption></figure>
-    <figure><img src="img/beard.jpg" alt="Full beard client in the chair"><figcaption>Beard game strong</figcaption></figure>
-    <figure><span class="sticker k" style="bottom:42px;right:-10px;transform:rotate(6deg)">21+ bar</span><img src="img/bar.jpg" alt="The whiskey bar inside the shop"><figcaption>The bar</figcaption></figure>
+    <figure><span class="sticker k" style="top:-10px;left:-8px">Est. 2020</span><img decoding="async" fetchpriority="high" width="551" height="659" src="img/storefront-sign.jpg" alt="Razor and Whiskey storefront on San Antonio Street"><figcaption>118 W San Antonio</figcaption></figure>
+    <figure><img decoding="async" width="551" height="659" src="img/slickback.jpg" alt="Slicked-back cut, side profile"><figcaption>Clean.</figcaption></figure>
+    <figure><span class="sticker" style="top:-12px;right:-6px;transform:rotate(7deg)">Pour's on us</span><img decoding="async" width="551" height="659" src="img/barber-pour.jpg" alt="Barber giving a hot towel service, whiskey on the tray"><figcaption>Hot towel + a pour</figcaption></figure>
+    <figure><img decoding="async" width="551" height="659" src="img/beard.jpg" alt="Full beard client in the chair"><figcaption>Beard game strong</figcaption></figure>
+    <figure><span class="sticker k" style="bottom:42px;right:-10px;transform:rotate(6deg)">21+ bar</span><img decoding="async" width="551" height="659" src="img/bar.jpg" alt="The whiskey bar inside the shop"><figcaption>The bar</figcaption></figure>
   </div>
 </div></header>
 
@@ -253,7 +286,7 @@ footer img{height:44px;width:auto}
 </div></section>
 
 <section class="band" id="need" style="background:var(--soft)"><div class="wrap need">
-  <img src="img/haircut-floor.jpg" alt="The words U NEED A HAIRCUT spelled out in cut hair on the shop floor">
+  <img decoding="async" width="551" height="659" src="img/haircut-floor.jpg" alt="The words U NEED A HAIRCUT spelled out in cut hair on the shop floor">
   <div>
     <h2 class="loud">U need a <em>haircut.</em></h2>
     <p>Your barber noticed. Your mom noticed. Your group chat definitely noticed. Let's fix that before the weekend.</p>
@@ -262,7 +295,7 @@ footer img{height:44px;width:auto}
 </div></section>
 
 <section class="band exp" id="experience"><div class="wrap split">
-  <div class="pair"><img src="img/client-glass.jpg" alt="Client relaxing in the chair with a glass of whiskey"><img src="img/beer.jpg" alt="A cold beer at the shop bar"></div>
+  <div class="pair"><img decoding="async" width="551" height="659" src="img/client-glass.jpg" alt="Client relaxing in the chair with a glass of whiskey"><img decoding="async" width="551" height="659" src="img/beer.jpg" alt="A cold beer at the shop bar"></div>
   <div>
     <h2>Every cut comes with a pour</h2>
     <p class="lead">Pull up a chair, pick your drink and settle in. This is the part of the week you look forward to.</p>
@@ -294,7 +327,7 @@ footer img{height:44px;width:auto}
     <button class="btn white fill" id="studBtn" style="margin-top:14px">Book the Texas State cut</button>
     <div class="toggle"><button class="switch" role="switch" aria-checked="false" id="gd" aria-label="Game-day mode"></button><span>Game-day mode: turn the whole site maroon and gold</span></div>
   </div>
-  <div class="pair"><img src="img/stadium.jpg" alt="Razor and Whiskey on the field at a Texas State game"><img src="img/flag.jpg" alt="Fan holding the Razor and Whiskey flag in a stadium"></div>
+  <div class="pair"><img decoding="async" width="551" height="659" src="img/stadium.jpg" alt="Razor and Whiskey on the field at a Texas State game"><img decoding="async" width="551" height="659" src="img/flag.jpg" alt="Fan holding the Razor and Whiskey flag in a stadium"></div>
 </div></section>
 
 <section class="band" id="ig"><div class="wrap">
@@ -310,11 +343,11 @@ footer img{height:44px;width:auto}
     <div class="ctas" style="justify-content:flex-start"><button class="btn fill" id="stamp">Stamp a visit</button><button class="btn" id="unstamp">Start over</button></div>
     <p class="note" id="pmsg"></p>
   </div>
-  <div class="pcard"><img src="img/logo-w.png" alt="Razor &amp; Whiskey"><div class="punch" id="punch"></div><p style="margin:0;color:#bdb5ac;font-size:14px">Demo card. The real one stamps itself from Square checkouts.</p></div>
+  <div class="pcard"><img src="img/logo-w.png" width="837" height="235" alt="Razor &amp; Whiskey"><div class="punch" id="punch"></div><p style="margin:0;color:#bdb5ac;font-size:14px">Demo card. The real one stamps itself from Square checkouts.</p></div>
 </div></section>
 
 <section class="band" id="visit" style="background:var(--soft)"><div class="wrap visit">
-  <img src="img/storefront.jpg" alt="Front door of Razor and Whiskey">
+  <img decoding="async" width="551" height="659" src="img/storefront.jpg" alt="Front door of Razor and Whiskey">
   <div>
     <h2>Visit the shop</h2>
     <p style="font-size:18px;margin:0 0 6px"><b>118 W San Antonio St</b><br>San Marcos, TX 78666</p>
@@ -324,7 +357,7 @@ footer img{height:44px;width:auto}
   <div><h3 style="margin-bottom:8px">Hours</h3><table id="hrs"></table></div>
 </div></section>
 
-<footer class="band" style="padding-block:30px"><div class="wrap"><img src="img/logo-w.png" alt="Razor &amp; Whiskey"><span>© 2026 Razor &amp; Whiskey · San Marcos, TX</span></div></footer>
+<footer class="band" style="padding-block:30px"><div class="wrap"><img src="img/logo-w.png" width="837" height="235" alt="Razor &amp; Whiskey"><span>© 2026 Razor &amp; Whiskey · San Marcos, TX</span></div></footer>
 
 <a class="btn fill mbook" href="#book">Book your chair</a>
 <div class="toast" id="toast" role="status">See you in the chair</div>
@@ -351,7 +384,7 @@ function status(){const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Chi
 status();setInterval(status,60000);
 
 // services + quick book
-$('svc').innerHTML=groups.map(g=>`<article class="card"><figure><img src="img/${g.img}" alt="${g.alt}" loading="lazy"></figure><div class="body"><h3>${g.t}</h3>${g.items.map(i=>`<div class="row"><b>${i[0]}</b><span class="p">$${i[2]}</span><span>${i[1]}</span></div>`).join('')}<div class="sp"></div><a class="btn fill" href="#book" data-svc="${g.items[0][0]}">Book ${g.t.split(' ')[0].toLowerCase()}</a></div></article>`).join('');
+$('svc').innerHTML=groups.map(g=>`<article class="card"><figure><img decoding="async" width="551" height="659" src="img/${g.img}" alt="${g.alt}" loading="lazy"></figure><div class="body"><h3>${g.t}</h3>${g.items.map(i=>`<div class="row"><b>${i[0]}</b><span class="p">$${i[2]}</span><span>${i[1]}</span></div>`).join('')}<div class="sp"></div><a class="btn fill" href="#book" data-svc="${g.items[0][0]}">Book ${g.t.split(' ')[0].toLowerCase()}</a></div></article>`).join('');
 const all=groups.flatMap(g=>g.items);
 $('qsvc').innerHTML=all.map(i=>`<option value="${i[0]}">${i[0]} · $${i[2]}</option>`).join('');
 document.addEventListener('click',e=>{const a=e.target.closest('[data-svc]');if(a)$('qsvc').value=a.dataset.svc});
@@ -360,6 +393,19 @@ const red=matchMedia('(prefers-reduced-motion:reduce)').matches;
 function party(x,y){if(red)return;const cols=['#c47a2c','#0b0a0a','#c9ae7c','#ffffff'];for(let i=0;i<36;i++){const c=document.createElement('i');c.className='cf';c.style.left=x+'px';c.style.top=y+'px';c.style.background=cols[i%4];c.style.border='1px solid #0002';c.style.setProperty('--dx',(Math.random()*400-200)+'px');c.style.setProperty('--rot',(Math.random()*720-360)+'deg');c.style.animationDelay=(Math.random()*.15)+'s';document.body.appendChild(c);setTimeout(()=>c.remove(),1500)}}
 function toast(t){$('toast').textContent=t;$('toast').classList.add('on');setTimeout(()=>$('toast').classList.remove('on'),1800)}
 $('qbf').addEventListener('submit',e=>{e.preventDefault();const r=e.submitter?e.submitter.getBoundingClientRect():{left:innerWidth/2,top:innerHeight/2,width:0};party(r.left+r.width/2,r.top);toast('See you in the chair');setTimeout(()=>{location.href=SQ},red?0:1100)});
+
+// reveal on scroll
+const rio=('IntersectionObserver' in window)?new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rio.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'}):null;
+function reveal(root){(root||document).querySelectorAll('main h2,section h2,.lead,.card,.need img,.pair img,.gal button,.pcard,.drink,.ig a,.visit>*,.svc+.note,.big').forEach((el,i)=>{if(el.closest('.hero')||el.classList.contains('rv'))return;el.classList.add('rv');const sib=[...el.parentElement.children].indexOf(el);el.style.setProperty('--d',Math.min(sib,6)*0.08+'s');rio?rio.observe(el):el.classList.add('in')})}
+reveal();
+
+// hero depth: photos drift with the pointer
+const strip=document.querySelector('.strip');
+if(!red&&matchMedia('(hover:hover)').matches){strip.addEventListener('pointermove',e=>{const r=strip.getBoundingClientRect();const mx=(e.clientX-r.left)/r.width-.5,my=(e.clientY-r.top)/r.height-.5;[...strip.children].forEach((f,i)=>{const k=(i%2?1:-1)*(6+i*2);f.style.translate=`${mx*k}px ${my*k*.6}px`})});strip.addEventListener('pointerleave',()=>[...strip.children].forEach(f=>f.style.translate=''))}
+
+// hero video: drop a clip at media/hero.mp4 and it appears automatically
+const hv=$('hvv');hv.addEventListener('loadeddata',()=>{$('hv').classList.add('on');if(!red)hv.play().catch(()=>{})});hv.addEventListener('error',()=>{},true);
+hv.src='media/hero.mp4';hv.load();
 
 // nav barber pole
 $('nstripes').innerHTML=Array.from({length:12},(_,i)=>`<path d="M6 ${i*40-40}l48 -34v18l-48 34z" fill="${i%2?'#0b0a0a':'#c47a2c'}"/>`).join('');
@@ -388,7 +434,8 @@ $('gd').onclick=e=>{const on=e.currentTarget.getAttribute('aria-checked')!=='tru
 const T=[['all','All'],['cuts','Cuts'],['shop','The shop'],['bobcats','Bobcats']];let tab='all',view=[],cur=0;
 function gal(){$('tabs').innerHTML=T.map(t=>`<button data-t="${t[0]}" aria-pressed="${tab===t[0]}">${t[1]}</button>`).join('');
  view=photos.filter(p=>tab==='all'||p[2]===tab);
- $('gal').innerHTML=view.map((p,i)=>`<button data-i="${i}" aria-label="Open photo: ${p[1]}"><img src="img/${p[0]}.jpg" alt="${p[1]}" loading="lazy"><span>${p[1]}</span></button>`).join('')}
+ if(typeof reveal==='function')setTimeout(()=>reveal($('gal')),0);
+ $('gal').innerHTML=view.map((p,i)=>`<button data-i="${i}" aria-label="Open photo: ${p[1]}"><img decoding="async" width="551" height="659" src="img/${p[0]}.jpg" alt="${p[1]}" loading="lazy"><span>${p[1]}</span></button>`).join('')}
 $('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){tab=b.dataset.t;gal()}});
 function show(i){cur=(i+view.length)%view.length;const p=view[cur];$('lbi').src='img/'+p[0]+'.jpg';$('lbi').alt=p[1];$('lbc').textContent=p[1]+'  ·  '+(cur+1)+' of '+view.length}
 $('gal').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;show(+b.dataset.i);$('lb').classList.add('on');$('lbx').focus()});
@@ -403,7 +450,7 @@ $('shuf').onclick=()=>{const g=$('gal');document.body.classList.add('shuffling')
  setTimeout(()=>{for(let i=photos.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[photos[i],photos[j]]=[photos[j],photos[i]]}gal();document.body.classList.remove('shuffling')},red?0:300)};
 
 // instagram row
-$('igrid').innerHTML=['pomp','barber-hat','client-glass','crop-cut','flag','interior-door'].map(n=>`<a href="https://www.instagram.com/razorandwhiskey/" aria-label="Open @razorandwhiskey on Instagram"><img src="img/${n}.jpg" alt="" loading="lazy"></a>`).join('');
+$('igrid').innerHTML=['pomp','barber-hat','client-glass','crop-cut','flag','interior-door'].map(n=>`<a href="https://www.instagram.com/razorandwhiskey/" aria-label="Open @razorandwhiskey on Instagram"><img decoding="async" width="551" height="659" src="img/${n}.jpg" alt="" loading="lazy"></a>`).join('');
 }
 </script>
 </body>
