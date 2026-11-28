@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Razor & Whiskey Photo Edition</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE occasion: clean luxury barbershop, the shop's own photos do the talking
+/* VOICE occasion: luxury barbershop with swagger, loud like its Instagram promos, the shop's own photos do the talking
    IDEA a gallery wall in a sharp black-and-white shop: white walls, black frames, his logo on the door
    PICTURE a full-width strip of real shop photos under the title: storefront, cuts, the pour
    COLOUR white ground, black ink and bands, whiskey #c47a2c only on hover and highlights; TXST maroon only in the Bobcats band
-   TYPE Cormorant Garamond (matches logo serif) + Inter
+   TYPE Cormorant Garamond (logo serif) for elegance, Anton (his promo posters) for loud moments, Inter for text
    LAYOUT laptop: centered title, 5-photo strip, black quick-book bar; phone: title, swipeable strip, sticky book button */
 :root{color-scheme:light;--bg:#fff;--ink:#0b0a0a;--mute:#5f5852;--line:#e6e1da;--soft:#f6f4f1;--whisk:#c47a2c;--maroon:#501214;--goldl:#c9ae7c}
 *{box-sizing:border-box;min-width:0}
@@ -127,31 +127,101 @@ footer .wrap{display:flex;gap:20px;flex-wrap:wrap;justify-content:space-between;
 footer img{height:44px;width:auto}
 .note{font-size:13px;color:var(--mute);margin-top:14px}
 .mbook{display:none}
+.loud{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.01em;text-transform:uppercase;line-height:.95}
+/* snapshot strip */
+.strip{gap:clamp(8px,1.4vw,18px);padding:14px 4px 8px}
+.strip figure{position:relative;overflow:visible;aspect-ratio:auto;background:#fff;padding:8px 8px 34px;box-shadow:0 10px 24px #0b0a0a26;transition:transform .35s cubic-bezier(.3,1.4,.5,1)}
+.strip figure img{aspect-ratio:4/5;height:auto}
+.strip figure:nth-child(odd){transform:rotate(-2.4deg)}
+.strip figure:nth-child(even){transform:rotate(2deg) translateY(10px)}
+.strip figure:hover{transform:rotate(0) translateY(-10px) scale(1.04);z-index:2}
+.strip figure:hover img{transform:none}
+.strip figcaption{position:absolute;left:10px;bottom:7px;font:600 16px 'Cormorant Garamond',serif;color:var(--ink)}
+.sticker{position:absolute;z-index:3;font:400 15px/1 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.03em;padding:9px 12px;background:var(--whisk);color:#fff;transform:rotate(-8deg);box-shadow:0 4px 10px #0003}
+.sticker.k{background:var(--ink)}
+/* marquee */
+.marq{background:var(--ink);color:#fff;overflow:hidden;white-space:nowrap;border-block:3px solid var(--whisk)}
+.marq div{display:inline-flex;gap:28px;padding:14px 0;animation:mq 28s linear infinite}
+.marq span{font:400 clamp(22px,2.6vw,34px)/1 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.02em}
+.marq i{color:var(--whisk);font-style:normal}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* u need a haircut */
+.need{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.need img{width:100%;aspect-ratio:4/5;object-fit:cover;transform:rotate(-2deg);box-shadow:0 14px 30px #0b0a0a30;border:10px solid #fff}
+.need h2{font-size:clamp(64px,10vw,150px);margin:0 0 12px}
+.need h2 em{font-style:normal;color:var(--whisk)}
+.need p{font-size:19px;color:var(--mute);max-width:40ch}
+/* drink flip cards */
+.drinks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:6px 0 24px}
+.drink{perspective:700px;border:0;padding:0;background:none;cursor:pointer;aspect-ratio:3/4}
+.drink .in{display:block;position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d}
+.drink[aria-pressed=true] .in{transform:rotateY(180deg)}
+.drink .f,.drink .b{position:absolute;inset:0;backface-visibility:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:14px;text-align:left}
+.drink .f{background:var(--ink);color:#fff}
+.drink .f b{font:400 clamp(20px,2vw,26px)/1 Anton,Impact,sans-serif;text-transform:uppercase}
+.drink .f small{color:#bdb5ac;font-size:13px;margin-top:6px}
+.drink .b{background:var(--whisk);color:#fff;transform:rotateY(180deg);font:600 19px/1.2 'Cormorant Garamond',serif}
+.drink .glass{position:absolute;top:16px;left:14px;width:34px;height:44px}
+/* gallery shuffle */
+.gal button{transition:transform .4s}
+.shuffling .gal button{transform:scale(.92) rotate(var(--r,0deg))}
+/* pour card */
+.punchwrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.pcard{background:var(--ink);color:#fff;padding:26px;position:relative;box-shadow:0 14px 30px #0b0a0a30;transform:rotate(1.2deg)}
+.pcard img{height:38px;width:auto}
+.punch{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin:20px 0 14px}
+.hole{aspect-ratio:1;border-radius:50%;border:2px dashed #ffffff55;display:grid;place-items:center;font:400 15px Anton,Impact,sans-serif;color:#ffffff80}
+.hole.on{border:2px solid var(--whisk);background:var(--whisk);color:#fff;animation:pop .35s}
+.hole.last{border-color:var(--goldl);color:var(--goldl)}
+@keyframes pop{50%{transform:scale(1.25) rotate(-10deg)}}
+/* game day */
+.toggle{display:flex;align-items:center;gap:14px;margin-top:22px;font-weight:600}
+.switch{width:64px;height:36px;border-radius:999px;border:2px solid var(--goldl);background:transparent;position:relative;cursor:pointer;flex:none}
+.switch::after{content:"";position:absolute;top:4px;left:4px;width:24px;height:24px;border-radius:50%;background:var(--goldl);transition:left .2s}
+.switch[aria-checked=true]{background:var(--goldl)}
+.switch[aria-checked=true]::after{left:30px;background:var(--maroon)}
+.gdban{display:none;background:var(--goldl);color:var(--ink);text-align:center;padding:10px 16px;font:400 18px Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.03em}
+.gameday .gdban{display:block}
+.gameday nav{background:var(--maroon);border-color:var(--maroon)}
+.gameday nav .links a{color:#ead9d3}.gameday nav .logo img{filter:invert(1)}
+.gameday .qb,.gameday .marq,.gameday .drink .f,.gameday .pcard,.gameday footer{background:var(--maroon)}
+.gameday .marq{border-color:var(--goldl)}.gameday .marq i{color:var(--goldl)}
+/* toast + confetti */
+.toast{position:fixed;left:50%;top:22px;transform:translate(-50%,-140%);z-index:80;background:var(--ink);color:#fff;padding:14px 22px;font:400 20px Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.03em;transition:transform .35s;box-shadow:0 10px 24px #0005}
+.toast.on{transform:translate(-50%,0)}
+.cf{position:fixed;z-index:79;width:10px;height:16px;pointer-events:none;animation:fall 1.2s ease-in forwards}
+@keyframes fall{to{transform:translate(var(--dx),110vh) rotate(var(--rot));opacity:.6}}
+@media(max-width:960px){.drinks{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.need,.punchwrap{grid-template-columns:minmax(0,1fr)}.strip figure:nth-child(even){transform:rotate(2deg)}.strip{padding-block:14px 20px}}
+@media(prefers-reduced-motion:reduce){.marq div,.cf,.hole.on{animation:none}}
 @media(max-width:960px){.svc{grid-template-columns:minmax(0,1fr)}.card{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr)}.card figure{aspect-ratio:auto;height:100%}.visit{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.visit img{display:none}.gal{grid-template-columns:repeat(3,minmax(0,1fr))}.qb form{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.qb .t{grid-column:1/-1}}
 @media(max-width:700px){nav .links{display:none}nav .btn{margin-left:auto}.strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*max(5vw,16px));padding-inline:16px}.strip figure{flex:0 0 68%;scroll-snap-align:center}.split,.bob .split,.visit{grid-template-columns:minmax(0,1fr)}.card{display:flex}.card figure{aspect-ratio:4/3}.gal{grid-template-columns:repeat(2,minmax(0,1fr))}.ig{grid-template-columns:repeat(3,minmax(0,1fr))}.qb form{grid-template-columns:minmax(0,1fr)}.mbook{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:40;box-shadow:0 6px 20px #0004}body{padding-bottom:76px}.lb .ctl{top:auto;bottom:18px;transform:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
+<div class="gdban" id="gdban">Game day at R&amp;W · Eat 'em up, Cats · Wear maroon to your cut</div>
 <nav>
   <a class="logo" href="#top"><img src="img/logo-k.png" alt="Razor &amp; Whiskey Luxury Barbershop"></a>
-  <div class="links"><a href="#services">Services</a><a href="#experience">The pour</a><a href="#gallery">Gallery</a><a href="#bobcats">Bobcats</a><a href="#visit">Visit</a></div>
+  <div class="links"><a href="#services">Services</a><a href="#experience">The pour</a><a href="#card">Pour card</a><a href="#gallery">Gallery</a><a href="#bobcats">Bobcats</a><a href="#visit">Visit</a></div>
   <a class="btn fill" href="https://square.site/book/CS80DZ8GZ41S8/razor-whiskey-luxury-barbershop-san-marcos-tx">Book now</a>
 </nav>
 
 <header class="band hero" id="top"><div class="wrap">
   <span class="status"><i class="dot" id="dot"></i><span id="stat">Checking hours…</span></span>
   <h1>Luxury cuts. Hot towels. Good whiskey.</h1>
-  <p>Downtown San Marcos since 2020. Sharp fades, straight-razor shaves and a pour on the house, every visit.</p>
+  <p>Downtown San Marcos since 2020. Sharp fades, straight-razor shaves, good company and a pour on the house. Every. Single. Visit.</p>
   <div class="ctas"><a class="btn fill" href="#book">Book your chair</a><a class="btn" href="#gallery">See the work</a></div>
   <div class="strip">
-    <figure><img src="img/storefront-sign.jpg" alt="Razor and Whiskey storefront on San Antonio Street"></figure>
-    <figure><img src="img/slickback.jpg" alt="Slicked-back cut, side profile"></figure>
-    <figure><img src="img/barber-pour.jpg" alt="Barber giving a hot towel service, whiskey on the tray"></figure>
-    <figure><img src="img/beard.jpg" alt="Full beard client in the chair"></figure>
-    <figure><img src="img/bar.jpg" alt="The whiskey bar inside the shop"></figure>
+    <figure><span class="sticker k" style="top:-10px;left:-8px">Est. 2020</span><img src="img/storefront-sign.jpg" alt="Razor and Whiskey storefront on San Antonio Street"><figcaption>118 W San Antonio</figcaption></figure>
+    <figure><img src="img/slickback.jpg" alt="Slicked-back cut, side profile"><figcaption>Clean.</figcaption></figure>
+    <figure><span class="sticker" style="top:-12px;right:-6px;transform:rotate(7deg)">Pour's on us</span><img src="img/barber-pour.jpg" alt="Barber giving a hot towel service, whiskey on the tray"><figcaption>Hot towel + a pour</figcaption></figure>
+    <figure><img src="img/beard.jpg" alt="Full beard client in the chair"><figcaption>Beard game strong</figcaption></figure>
+    <figure><span class="sticker k" style="bottom:42px;right:-10px;transform:rotate(6deg)">21+ bar</span><img src="img/bar.jpg" alt="The whiskey bar inside the shop"><figcaption>The bar</figcaption></figure>
   </div>
 </div></header>
+
+<div class="marq" aria-hidden="true"><div id="mq"></div></div>
 
 <section class="qb" id="book" aria-label="Quick book">
   <form id="qbf">
@@ -169,22 +239,29 @@ footer img{height:44px;width:auto}
   <p class="note">Prices from the current booking page.</p>
 </div></section>
 
+<section class="band" id="need" style="background:var(--soft)"><div class="wrap need">
+  <img src="img/haircut-floor.jpg" alt="The words U NEED A HAIRCUT spelled out in cut hair on the shop floor">
+  <div>
+    <h2 class="loud">U need a <em>haircut.</em></h2>
+    <p>Your barber noticed. Your mom noticed. Your group chat definitely noticed. Let's fix that before the weekend.</p>
+    <div class="ctas" style="justify-content:flex-start;margin-top:22px"><a class="btn fill" href="#book">Fine, book me in</a><a class="btn" href="#gallery">Show me proof</a></div>
+  </div>
+</div></section>
+
 <section class="band exp" id="experience"><div class="wrap split">
   <div class="pair"><img src="img/client-glass.jpg" alt="Client relaxing in the chair with a glass of whiskey"><img src="img/beer.jpg" alt="A cold beer at the shop bar"></div>
   <div>
     <h2>Every cut comes with a pour</h2>
     <p class="lead">Pull up a chair, pick your drink and settle in. This is the part of the week you look forward to.</p>
-    <div class="perks">
-      <div><i>1</i><p style="margin:0"><b>Pick your pour</b><span>Whiskey neat or on the rocks, a cold beer, or coffee. 21+ with ID for the good stuff.</span></p></div>
-      <div><i>2</i><p style="margin:0"><b>Hot towel, every time</b><span>Full service and shaves finish with hot towels and a straight razor.</span></p></div>
-      <div><i>3</i><p style="margin:0"><b>Leave looking right</b><span>Your barber gets to know your style so the next cut is even better.</span></p></div>
-    </div>
-    <a class="btn fill" href="#book">Book with a pour</a>
+    <p class="it" style="margin:0 0 10px;font-weight:600">Tap a glass to see what you're in for:</p>
+    <div class="drinks" id="drinks"></div>
+    <p class="note" style="margin:0 0 20px">Whiskey and beer for 21+ with ID. Pours are complimentary with any service.</p>
+        <a class="btn fill" href="#book">Book with a pour</a>
   </div>
 </div></section>
 
 <section class="band" id="gallery"><div class="wrap">
-  <div class="ghead"><div><h2>The work</h2><p class="lead" style="margin:0">Tap any photo to see it full size.</p></div><div class="tabs" id="tabs"></div></div>
+  <div class="ghead"><div><h2>The work</h2><p class="lead" style="margin:0">Tap any photo to see it full size.</p></div><div style="display:flex;gap:8px;flex-wrap:wrap"><div class="tabs" id="tabs"></div><button class="btn" id="shuf" style="min-height:44px">Shuffle the wall</button></div></div>
   <div class="gal" id="gal"></div>
 </div></section>
 
@@ -202,6 +279,7 @@ footer img{height:44px;width:auto}
     <div class="big">15+</div>
     <p style="font-size:19px;margin-top:6px"><b>NIL deals</b> with Texas State athletes, and counting</p>
     <button class="btn white fill" id="studBtn" style="margin-top:14px">Book the Texas State cut</button>
+    <div class="toggle"><button class="switch" role="switch" aria-checked="false" id="gd" aria-label="Game-day mode"></button><span>Game-day mode: turn the whole site maroon and gold</span></div>
   </div>
   <div class="pair"><img src="img/stadium.jpg" alt="Razor and Whiskey on the field at a Texas State game"><img src="img/flag.jpg" alt="Fan holding the Razor and Whiskey flag in a stadium"></div>
 </div></section>
@@ -210,6 +288,16 @@ footer img{height:44px;width:auto}
   <div class="ghead" style="margin:0"><div><h2>@razorandwhiskey</h2><p class="lead" style="margin:0">New cuts, specials and shop life, straight from Instagram.</p></div><a class="btn" href="https://www.instagram.com/razorandwhiskey/">Follow on Instagram</a></div>
   <div class="ig" id="igrid"></div>
   <p class="note">On the live site this row updates on its own with the latest posts.</p>
+</div></section>
+
+<section class="band" id="card"><div class="wrap punchwrap">
+  <div>
+    <h2>The pour card</h2>
+    <p class="lead">Every cut gets a stamp. Fill the card and your sixth visit comes with a top-shelf pour. Go ahead, tap it.</p>
+    <div class="ctas" style="justify-content:flex-start"><button class="btn fill" id="stamp">Stamp a visit</button><button class="btn" id="unstamp">Start over</button></div>
+    <p class="note" id="pmsg"></p>
+  </div>
+  <div class="pcard"><img src="img/logo-w.png" alt="Razor &amp; Whiskey"><div class="punch" id="punch"></div><p style="margin:0;color:#bdb5ac;font-size:14px">Demo card. The real one stamps itself from Square checkouts.</p></div>
 </div></section>
 
 <section class="band" id="visit" style="background:var(--soft)"><div class="wrap visit">
@@ -226,6 +314,7 @@ footer img{height:44px;width:auto}
 <footer class="band" style="padding-block:30px"><div class="wrap"><img src="img/logo-w.png" alt="Razor &amp; Whiskey"><span>© 2026 Razor &amp; Whiskey · San Marcos, TX</span></div></footer>
 
 <a class="btn fill mbook" href="#book">Book your chair</a>
+<div class="toast" id="toast" role="status">See you in the chair</div>
 
 <script>
 {
@@ -254,7 +343,30 @@ const all=groups.flatMap(g=>g.items);
 $('qsvc').innerHTML=all.map(i=>`<option value="${i[0]}">${i[0]} · $${i[2]}</option>`).join('');
 document.addEventListener('click',e=>{const a=e.target.closest('[data-svc]');if(a)$('qsvc').value=a.dataset.svc});
 $('studBtn').onclick=()=>{$('qsvc').value='Texas State student';$('book').scrollIntoView()};
-$('qbf').addEventListener('submit',e=>{e.preventDefault();location.href=SQ});
+const red=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function party(x,y){if(red)return;const cols=['#c47a2c','#0b0a0a','#c9ae7c','#ffffff'];for(let i=0;i<36;i++){const c=document.createElement('i');c.className='cf';c.style.left=x+'px';c.style.top=y+'px';c.style.background=cols[i%4];c.style.border='1px solid #0002';c.style.setProperty('--dx',(Math.random()*400-200)+'px');c.style.setProperty('--rot',(Math.random()*720-360)+'deg');c.style.animationDelay=(Math.random()*.15)+'s';document.body.appendChild(c);setTimeout(()=>c.remove(),1500)}}
+function toast(t){$('toast').textContent=t;$('toast').classList.add('on');setTimeout(()=>$('toast').classList.remove('on'),1800)}
+$('qbf').addEventListener('submit',e=>{e.preventDefault();const r=e.submitter?e.submitter.getBoundingClientRect():{left:innerWidth/2,top:innerHeight/2,width:0};party(r.left+r.width/2,r.top);toast('See you in the chair');setTimeout(()=>{location.href=SQ},red?0:1100)});
+
+// marquee
+const words=['Fresh fades','Hot towels','Cold beer','Good whiskey','Straight razor','Eat \'em up, Cats','San Marcos, TX','Est. 2020'];
+const run=words.map(w=>`<span>${w}</span><i class="loud" style="font-size:28px">✦</i>`).join('');$('mq').innerHTML=run+run;
+
+// drink flip cards
+const drinks=[['Whiskey, neat','The classic','Sip slow. Your barber is an artist, not a pit crew.'],['On the rocks','One big cube','Cool, calm and lined up.'],['Cold beer','A Texas pick','Crack one, kick back, watch the game on the shop TVs.'],['Coffee','Zero proof','Lunch break cut? We got you, and your boss never has to know.']];
+$('drinks').innerHTML=drinks.map((d,i)=>`<button class="drink" aria-pressed="false" aria-label="${d[0]}: tap to flip"><span class="in"><span class="f"><svg class="glass" viewBox="0 0 34 44"><path d="M3 4h28l-3 36H6z" fill="none" stroke="#fff" stroke-width="2"/><path d="M5 ${i===2?10:24}h24l-1.6 ${i===2?28:14}H6.6z" fill="${i===3?'#6b4a33':'#c47a2c'}"/></svg><b>${d[0]}</b><small>${d[1]}</small></span><span class="b">${d[2]}</span></span></button>`).join('');
+$('drinks').addEventListener('click',e=>{const b=e.target.closest('.drink');if(b)b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true')});
+
+// pour card
+let stamps=3;try{const v=localStorage.getItem('rw-stamps');if(v!==null)stamps=+v}catch(_){}
+function punch(){$('punch').innerHTML=Array.from({length:6},(_,i)=>`<div class="hole ${i<stamps?'on':''} ${i===5?'last':''}">${i===5?'Pour':i+1}</div>`).join('');
+ $('pmsg').textContent=stamps>=6?'Card full. Top-shelf pour on your next visit!':stamps===5?'One more cut to the top-shelf pour.':(5-stamps)+' more cuts to go.';
+ try{localStorage.setItem('rw-stamps',stamps)}catch(_){}}
+$('stamp').onclick=e=>{stamps=stamps>=6?1:stamps+1;punch();if(stamps===6){const r=e.currentTarget.getBoundingClientRect();party(r.left+r.width/2,r.top);toast('Top shelf, earned')}};
+$('unstamp').onclick=()=>{stamps=0;punch()};punch();
+
+// game day
+$('gd').onclick=e=>{const on=e.currentTarget.getAttribute('aria-checked')!=='true';e.currentTarget.setAttribute('aria-checked',on);document.documentElement.classList.toggle('gameday',on);if(on){const r=e.currentTarget.getBoundingClientRect();party(r.left+20,r.top);toast("Eat 'em up, Cats")}};
 
 // gallery + lightbox
 const T=[['all','All'],['cuts','Cuts'],['shop','The shop'],['bobcats','Bobcats']];let tab='all',view=[],cur=0;
@@ -271,6 +383,8 @@ document.addEventListener('keydown',e=>{if(!$('lb').classList.contains('on'))ret
 let sx=0;$('lb').addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
 $('lb').addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)show(cur+(dx<0?1:-1))});
 gal();
+$('shuf').onclick=()=>{const g=$('gal');document.body.classList.add('shuffling');[...g.children].forEach(b=>b.style.setProperty('--r',(Math.random()*10-5)+'deg'));
+ setTimeout(()=>{for(let i=photos.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[photos[i],photos[j]]=[photos[j],photos[i]]}gal();document.body.classList.remove('shuffling')},red?0:300)};
 
 // instagram row
 $('igrid').innerHTML=['pomp','barber-hat','client-glass','crop-cut','flag','interior-door'].map(n=>`<a href="https://www.instagram.com/razorandwhiskey/" aria-label="Open @razorandwhiskey on Instagram"><img src="img/${n}.jpg" alt="" loading="lazy"></a>`).join('');
