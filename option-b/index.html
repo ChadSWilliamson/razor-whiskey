@@ -221,10 +221,14 @@ footer img{height:44px;width:auto}
 /* barbers */
 .crew{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
 .barber{border:1px solid var(--line);background:#fff;display:flex;flex-direction:column}
-.barber .mono{aspect-ratio:5/3;background:var(--ink);color:#fff;display:grid;place-items:center;font:400 56px Anton,Impact,sans-serif;position:relative}
+.barber .mono{aspect-ratio:5/3;overflow:hidden;background:var(--ink);color:#fff;display:grid;place-items:center;font:400 56px Anton,Impact,sans-serif;position:relative}
 .barber .mono small{position:absolute;left:12px;top:10px;font:600 12px Inter,sans-serif;color:var(--goldl);letter-spacing:.02em}
 .barber .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
 .barber h3{font-size:26px}
+.barber .av{width:58%;max-width:150px;aspect-ratio:1;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 3px var(--whisk)}
+.barber .avi{width:58%;max-width:150px;aspect-ratio:1;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 3px var(--whisk);display:grid;place-items:center}
+.barber .bd{margin:0;font-size:15px;color:var(--ink)}
+.barber .mono{aspect-ratio:auto;padding:22px 0}
 .barber .h{color:var(--mute);font-size:14px;margin:-6px 0 0}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
 .tags span{font-size:12px;font-weight:600;padding:4px 9px;border:1px solid var(--line);background:var(--soft)}
@@ -331,7 +335,7 @@ footer img{height:44px;width:auto}
   <h2>Meet the barbers</h2>
   <p class="lead">Every chair has its own style. Pick your barber, see their work, book straight with them.</p>
   <div class="crew" id="crewg"></div>
-  <p class="note">Roster and specialties to confirm with the shop.</p>
+  <p class="note">Barbers and bios from the shop's Square booking page.</p>
 </div></section>
 
 <section class="band" id="need" style="background:var(--soft)"><div class="wrap need">
@@ -479,12 +483,12 @@ hv.src='media/hero.mp4';hv.load();
 // barbers
 const SQB=SQ;
 const crew=[
- {n:'Joshua "Q" Quintero',i:'Q',h:'q.tha_barber',yrs:'10+ years',t:['Shear expert','Thinning hair','Modern fades','Beards'],site:'https://bookwithqthabarber.com/',book:'https://squareup.com/appointments/book/2509ac9a-4d3b-4868-9444-7f561ed4a530/CS80DZ8GZ41S8/start?hl=en-US',star:1},
- {n:'Chas Garza',i:'CG',h:'thechasgarza',t:['Luxury cuts','Fades']},
- {n:'Iliana Tamez',i:'IT',h:'ilianakrisoltamez_',t:['Fades','Hot towel service']},
- {n:'Erick Suarez',i:'ES',h:'ericksuarezcastro',t:['Beards','Razor work']},
- {n:'Aidan',i:'A',h:'fadenaidan',t:['Fades','Tapers']}];
-$('crewg').innerHTML=crew.map(b=>`<article class="barber${b.star?' star':''}"><div class="mono">${b.yrs?`<small>${b.yrs} behind the chair</small>`:''}${b.i}</div><div class="body"><h3>${b.n}</h3><p class="h">@${b.h}</p><div class="tags">${b.t.map(t=>`<span>${t}</span>`).join('')}</div><div class="links"><a class="fill" href="${b.book||SQB}">Book</a><a href="https://www.instagram.com/${b.h}/">Instagram</a>${b.site?`<a href="${b.site}">Q's site</a>`:''}</div></div></article>`).join('');
+ {n:'Joshua "Q" Quintero',i:'Q',av:'av-q',h:'q.tha_barber',yrs:'10+ years',d:'Clean blends, textured scissor work and properly shaped beards.',t:['Clean fades','Sharp lineups','Shear work','Beards'],site:'https://bookwithqthabarber.com/',book:'https://squareup.com/appointments/book/2509ac9a-4d3b-4868-9444-7f561ed4a530/CS80DZ8GZ41S8/start?hl=en-US',star:1},
+ {n:'Chas Garza',i:'CG',av:'av-chas',h:'thechasgarza',d:'High-level, skilled cuts. Any cut or style, executed perfectly.',t:['Precision cuts','Any style']},
+ {n:'Iliana Tamez',i:'IT',h:'ilianakrisoltamez_',d:'Precision and care in every service, from razor shaves to shear work.',t:['Straight razor shaves','Shear work']},
+ {n:'John Duran',i:'JD',av:'av-john',d:'One of the shop\u2019s experienced, recommended pros. Meticulous with cuts and styles.',t:['Haircuts','Styling']},
+ {n:'Erick Suarez',i:'ES',av:'av-erick',h:'ericksuarezcastro',d:'Razor work and beard sculpting, straight from his reels.',t:['Razor work','Beard sculpting']}];
+$('crewg').innerHTML=crew.map(b=>`<article class="barber${b.star?' star':''}"><div class="mono">${b.yrs?`<small>${b.yrs} behind the chair</small>`:''}${b.av?`<img class="av" src="img/${b.av}.png" alt="${b.n}" width="240" height="240" loading="lazy">`:`<span class="avi">${b.i}</span>`}</div><div class="body"><h3>${b.n}</h3>${b.h?`<p class="h">@${b.h}</p>`:''}<p class="bd">${b.d}</p><div class="tags">${b.t.map(t=>`<span>${t}</span>`).join('')}</div><div class="links"><a class="fill" href="${b.book||SQB}">Book${b.star?' with Q':''}</a>${b.h?`<a href="https://www.instagram.com/${b.h}/">Instagram</a>`:''}${b.site?`<a href="${b.site}">Q's site</a>`:''}</div></div></article>`).join('');
 
 // bobcat spotlight
 $('spot').innerHTML=[['stadium','On the field','Game day with the Bobcats'],['flag','Flying the flag','R&W in the stands']].map(x=>`<figure><img src="img/${x[0]}.jpg" alt="${x[2]}" loading="lazy" decoding="async"><figcaption><b>${x[1]}</b><span>${x[2]}</span></figcaption></figure>`).join('');
