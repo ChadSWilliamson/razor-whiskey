@@ -36,7 +36,11 @@ button,select{font:inherit;color:inherit}
 .btn.white.fill:hover{background:var(--whisk);border-color:var(--whisk);color:#fff}
 /* nav */
 nav{position:sticky;top:0;z-index:30;background:#fffffff2;backdrop-filter:blur(8px);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:24px;padding:10px max(5vw,16px)}
+nav .logo{display:flex;align-items:center;gap:12px}
 nav .logo img{height:40px;width:auto}
+.npole{height:52px;width:13px;flex:none}
+.nstripes{animation:nspin 2.2s linear infinite}
+@keyframes nspin{to{transform:translateY(-80px)}}
 nav .links{display:flex;gap:24px;margin-left:auto;font-size:15px}
 nav .links a{text-decoration:none;color:var(--mute)}
 nav .links a:hover{color:var(--ink)}
@@ -193,7 +197,7 @@ footer img{height:44px;width:auto}
 @keyframes fall{to{transform:translate(var(--dx),110vh) rotate(var(--rot));opacity:.6}}
 @media(max-width:960px){.drinks{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){.need,.punchwrap{grid-template-columns:minmax(0,1fr)}.strip figure:nth-child(even){transform:rotate(2deg)}.strip{padding-block:14px 20px}}
-@media(prefers-reduced-motion:reduce){.marq div,.cf,.hole.on{animation:none}}
+@media(prefers-reduced-motion:reduce){.marq div,.cf,.hole.on,.nstripes{animation:none}}
 @media(max-width:960px){.svc{grid-template-columns:minmax(0,1fr)}.card{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr)}.card figure{aspect-ratio:auto;height:100%}.visit{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.visit img{display:none}.gal{grid-template-columns:repeat(3,minmax(0,1fr))}.qb form{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.qb .t{grid-column:1/-1}}
 @media(max-width:700px){nav .links{display:none}nav .btn{margin-left:auto}.strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*max(5vw,16px));padding-inline:16px}.strip figure{flex:0 0 68%;scroll-snap-align:center}.split,.bob .split,.visit{grid-template-columns:minmax(0,1fr)}.card{display:flex}.card figure{aspect-ratio:4/3}.gal{grid-template-columns:repeat(2,minmax(0,1fr))}.ig{grid-template-columns:repeat(3,minmax(0,1fr))}.qb form{grid-template-columns:minmax(0,1fr)}.mbook{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:40;box-shadow:0 6px 20px #0004}body{padding-bottom:76px}.lb .ctl{top:auto;bottom:18px;transform:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
@@ -202,7 +206,16 @@ footer img{height:44px;width:auto}
 <body>
 <div class="gdban" id="gdban">Game day at R&amp;W · Eat 'em up, Cats · Wear maroon to your cut</div>
 <nav>
-  <a class="logo" href="#top"><img src="img/logo-k.png" alt="Razor &amp; Whiskey Luxury Barbershop"></a>
+  <a class="logo" href="#top"><img src="img/logo-k.png" alt="Razor &amp; Whiskey Luxury Barbershop"><svg class="npole" viewBox="0 0 60 260" aria-hidden="true">
+      <defs><clipPath id="ntube"><rect x="14" y="34" width="32" height="192" rx="16"/></clipPath>
+      <linearGradient id="nchrome" x1="0" x2="1"><stop offset="0" stop-color="#8f8a84"/><stop offset=".45" stop-color="#f4f1ec"/><stop offset="1" stop-color="#6f6a64"/></linearGradient></defs>
+      <circle cx="30" cy="14" r="12" fill="url(#nchrome)" stroke="#0b0a0a33"/>
+      <rect x="8" y="22" width="44" height="13" rx="4" fill="url(#nchrome)" stroke="#0b0a0a33"/>
+      <g clip-path="url(#ntube)"><rect x="14" y="34" width="32" height="192" fill="#fff"/><g class="nstripes" id="nstripes"></g><rect x="21" y="40" width="4" height="180" rx="2" fill="#fff" opacity=".5"/></g>
+      <rect x="14" y="34" width="32" height="192" rx="16" fill="none" stroke="#0b0a0a55" stroke-width="2"/>
+      <rect x="8" y="225" width="44" height="13" rx="4" fill="url(#nchrome)" stroke="#0b0a0a33"/>
+      <circle cx="30" cy="248" r="9" fill="url(#nchrome)" stroke="#0b0a0a33"/>
+    </svg></a>
   <div class="links"><a href="#services">Services</a><a href="#experience">The pour</a><a href="#card">Pour card</a><a href="#gallery">Gallery</a><a href="#bobcats">Bobcats</a><a href="#visit">Visit</a></div>
   <a class="btn fill" href="https://square.site/book/CS80DZ8GZ41S8/razor-whiskey-luxury-barbershop-san-marcos-tx">Book now</a>
 </nav>
@@ -347,6 +360,9 @@ const red=matchMedia('(prefers-reduced-motion:reduce)').matches;
 function party(x,y){if(red)return;const cols=['#c47a2c','#0b0a0a','#c9ae7c','#ffffff'];for(let i=0;i<36;i++){const c=document.createElement('i');c.className='cf';c.style.left=x+'px';c.style.top=y+'px';c.style.background=cols[i%4];c.style.border='1px solid #0002';c.style.setProperty('--dx',(Math.random()*400-200)+'px');c.style.setProperty('--rot',(Math.random()*720-360)+'deg');c.style.animationDelay=(Math.random()*.15)+'s';document.body.appendChild(c);setTimeout(()=>c.remove(),1500)}}
 function toast(t){$('toast').textContent=t;$('toast').classList.add('on');setTimeout(()=>$('toast').classList.remove('on'),1800)}
 $('qbf').addEventListener('submit',e=>{e.preventDefault();const r=e.submitter?e.submitter.getBoundingClientRect():{left:innerWidth/2,top:innerHeight/2,width:0};party(r.left+r.width/2,r.top);toast('See you in the chair');setTimeout(()=>{location.href=SQ},red?0:1100)});
+
+// nav barber pole
+$('nstripes').innerHTML=Array.from({length:12},(_,i)=>`<path d="M6 ${i*40-40}l48 -34v18l-48 34z" fill="${i%2?'#0b0a0a':'#c47a2c'}"/>`).join('');
 
 // marquee
 const words=['Fresh fades','Hot towels','Cold beer','Good whiskey','Straight razor','Eat \'em up, Cats','San Marcos, TX','Est. 2020'];
