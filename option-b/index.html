@@ -255,6 +255,10 @@ footer img{height:44px;width:auto}
 .msg{background:#1a1817;border:1px dashed #ffffff40;padding:14px;font-size:15px;color:#efe9df;margin:0 0 12px;min-height:72px}
 .gameday .promo{background:var(--goldl);color:var(--ink)}.gameday .promo a,.gameday .promo button{color:var(--ink)}
 @media(max-width:700px){.spot,.rr{grid-template-columns:minmax(0,1fr)}.promo{font-size:14px}}
+.reel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.reelframe{justify-self:center;width:min(400px,100%);background:#fff;border:1px solid var(--line);box-shadow:0 14px 30px #0b0a0a26;transform:rotate(1.5deg)}
+.reelframe iframe{display:block;width:100%;height:min(720px,82svh);border:0}
+@media(max-width:700px){.reel{grid-template-columns:minmax(0,1fr)}.reelframe{transform:none}}
 /* reveal on scroll */
 .js .rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}
 .js .rv.in{opacity:1;transform:none}
@@ -294,7 +298,7 @@ footer img{height:44px;width:auto}
       <rect x="8" y="225" width="44" height="13" rx="4" fill="url(#nchrome)" stroke="#0b0a0a33"/>
       <circle cx="30" cy="248" r="9" fill="url(#nchrome)" stroke="#0b0a0a33"/>
     </svg><img src="img/logo-k.png" width="837" height="235" alt="Razor &amp; Whiskey Luxury Barbershop"></a>
-  <div class="links"><a href="#services">Services</a><a href="#experience">The pour</a><a href="#crew">Barbers</a><a href="#card">Pour card</a><a href="#gallery">Gallery</a><a href="#bobcats">Bobcats</a><a href="#visit">Visit</a></div>
+  <div class="links"><a href="#services">Services</a><a href="#experience">The pour</a><a href="#crew">Barbers</a><a href="#card">Pour card</a><a href="#watch">Watch</a><a href="#gallery">Gallery</a><a href="#bobcats">Bobcats</a><a href="#visit">Visit</a></div>
   <a class="btn fill" href="https://square.site/book/CS80DZ8GZ41S8/razor-whiskey-luxury-barbershop-san-marcos-tx">Book now</a>
 </nav>
 
@@ -357,6 +361,15 @@ footer img{height:44px;width:auto}
     <p class="note" style="margin:0 0 20px">Whiskey and beer for 21+ with ID. Pours are complimentary with any service.</p>
         <a class="btn fill" href="#book">Book with a pour</a>
   </div>
+</div></section>
+
+<section class="band" id="watch" style="background:var(--ink);color:#fff"><div class="wrap reel">
+  <div>
+    <h2 class="loud" style="font-size:clamp(48px,7vw,96px)">See it <span style="color:var(--whisk)">in the chair.</span></h2>
+    <p style="color:#bdb5ac;font-size:18px;max-width:42ch">Hit play. This is what an hour at Razor &amp; Whiskey looks like.</p>
+    <div class="ctas" style="justify-content:flex-start;margin-top:22px"><a class="btn white fill" href="#book">Book your chair</a><a class="btn white" href="https://www.instagram.com/razorandwhiskey/">More on Instagram</a></div>
+  </div>
+  <div class="reelframe"><iframe src="https://www.instagram.com/p/DHrDc_5JC1T/embed/" title="Razor and Whiskey Instagram reel" loading="lazy" allowtransparency="true" allow="encrypted-media; autoplay; clipboard-write" scrolling="no"></iframe></div>
 </div></section>
 
 <section class="band" id="gallery"><div class="wrap">
